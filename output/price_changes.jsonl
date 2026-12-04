@@ -618,3 +618,6 @@
 {"at": "2026-12-02T09:36:41+00:00", "confirmed_at": "2026-12-04T09:19:58+00:00", "model": "gemini-4-carbon-developer", "event": "gone", "old": 4.8, "old_seller": "atlascloud"}
 {"at": "2026-12-02T09:36:41+00:00", "confirmed_at": "2026-12-04T09:19:58+00:00", "model": "gemini-4-neon-developer", "event": "gone", "old": 6.0, "old_seller": "atlascloud"}
 {"at": "2026-12-02T09:36:41+00:00", "confirmed_at": "2026-12-04T09:19:58+00:00", "model": "glm-5.3-flash40%-off", "event": "gone", "old": 0.2375, "old_seller": "deepinfra"}
+{"at": "2026-12-04T19:56:51+00:00", "model": "qwen4-35b-a3b", "event": "new_seller", "old": 0.135, "new": 0.0675, "change_pct": -50.0, "old_seller": "edenai", "new_seller": "openrouter"}
+{"at": "2026-12-04T19:56:51+00:00", "model": "qwen4-35b-a3b", "event": "new_seller", "old": 0.285, "new": 0.1425, "change_pct": -50.0, "old_seller": "edenai", "new_seller": "openrouter", "item": "output_heavy"}
+{"at": "2026-12-04T19:56:51+00:00", "model": "qwen4-35b-a3b", "event": "new_seller", "old": 0.105075, "new": 0.052538, "change_pct": -50.0, "old_seller": "edenai", "new_seller": "openrouter", "item": "cached"}
