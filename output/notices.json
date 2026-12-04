@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-02T09:38:11+00:00",
+ "collected_at": "2026-12-04T09:21:32+00:00",
  "sources": [
   {
    "id": "anthropic_deprecations",
@@ -62,14 +62,14 @@
   {
    "vendor": "google",
    "kind": "retire",
-   "date": "2026-12-03",
-   "label": "gemini-omni-1.1-flash",
-   "model": null,
+   "date": "2026-12-15",
+   "label": "gemini-4-argon",
+   "model": "gemini-4-argon",
    "text": null,
    "source": "google_deprecations",
    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-   "replacement": "gemini-omni-1.2-flash (Effective December 3, 2026, the endpoint is automatically routing API requests to gemini-omni-1.2-flash)",
-   "first_seen": "2026-11-05T22:58:47+00:00"
+   "replacement": "gemini-4-carbon (gemini-4-argon is deprecated. Effective December 15, 2026, API requests will automatically route to gemini-4-carbon. Consider gemini-4-neon for faster responses.)",
+   "first_seen": "2026-12-04T09:21:32+00:00"
   },
   {
    "vendor": "google",
@@ -176,7 +176,7 @@
    "text": null,
    "source": "google_deprecations",
    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-   "replacement": "gemini-3.8-live",
+   "replacement": "gemini-4-live",
    "first_seen": "2026-11-13T22:58:33+00:00"
   },
   {
