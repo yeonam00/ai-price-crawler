@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-11T04:52:41+00:00",
+ "collected_at": "2026-12-11T22:32:22+00:00",
  "sources": [
   {
    "id": "anthropic_deprecations",
@@ -33,7 +33,7 @@
    "id": "google_changelog",
    "url": "https://ai.google.dev/gemini-api/docs/changelog",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
@@ -59,6 +59,18 @@
   }
  ],
  "notices": [
+  {
+   "vendor": "google",
+   "kind": "price",
+   "date": "2026-12-11",
+   "label": "Gemini 4",
+   "model": "gemini-4",
+   "text": "December 11, 2026 link Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027): Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate.",
+   "source": "google_changelog",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "replacement": null,
+   "first_seen": "2026-12-11T22:32:22+00:00"
+  },
   {
    "vendor": "google",
    "kind": "retire",
@@ -137,7 +149,7 @@
    "date": "2026-12-31",
    "label": "gpt-6-cyber",
    "model": null,
-   "text": "…GPT-6 Rosalind, GPT-6.2 Astra Healthcare, GPT-6.2 Sol Healthcare, GPT-6 Astra Healthcare, and GPT-6.1 Sol Healthcare promotional pricing is available at least through December 31, 2026.…",
+   "text": "…For GPT-6 Astra for Law, GPT-6.2 Astra for Law, GPT-6 Rosalind, and the Healthcare model configurations listed here, promotional pricing is available at least through December 31, 2026.…",
    "source": "openai_pricing",
    "url": "https://developers.openai.com/api/docs/pricing",
    "replacement": null,
