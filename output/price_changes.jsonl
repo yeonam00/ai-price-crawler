@@ -834,3 +834,5 @@
 {"at": "2026-12-14T23:38:49+00:00", "confirmed_at": "2026-12-16T08:11:52+00:00", "model": "gemini-4-carbon-link", "event": "gone", "old": 8.0, "old_seller": "google"}
 {"at": "2026-12-14T23:38:49+00:00", "confirmed_at": "2026-12-16T08:11:52+00:00", "model": "gemini-4-hydrogen-link", "event": "gone", "old": 3.0, "old_seller": "google"}
 {"at": "2026-12-14T23:38:49+00:00", "confirmed_at": "2026-12-16T08:11:52+00:00", "model": "gemini-4-neon-link", "event": "gone", "old": 6.0, "old_seller": "google"}
+{"at": "2026-12-15T17:10:13+00:00", "confirmed_at": "2026-12-16T17:10:13+00:00", "model": "deepseek-v4.1-flash-1214", "event": "price_change", "old": 0.3175, "new": 0.1625, "change_pct": -48.82, "old_seller": "openrouter", "new_seller": "openrouter", "item": "output_heavy"}
+{"at": "2026-12-15T17:10:13+00:00", "confirmed_at": "2026-12-16T17:10:13+00:00", "model": "deepseek-v4.1-flash-1214", "event": "price_change", "old": 0.11865, "new": 0.061775, "change_pct": -47.94, "old_seller": "openrouter", "new_seller": "openrouter", "item": "cached"}
