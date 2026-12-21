@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-21T13:39:57+00:00",
+ "collected_at": "2026-12-21T23:53:09+00:00",
  "sources": [
   {
    "id": "anthropic_deprecations",
@@ -47,7 +47,7 @@
    "id": "openai_pricing",
    "url": "https://developers.openai.com/api/docs/pricing",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": null
   },
   {
@@ -75,13 +75,13 @@
    "vendor": "openai",
    "kind": "price",
    "date": "2026-12-31",
-   "label": "gpt-6-cyber",
-   "model": null,
-   "text": "…For GPT-6 Astra for Law, GPT-6.2 Astra for Law, GPT-6 Rosalind, and the Healthcare model configurations listed here, promotional pricing is available at least through December 31, 2026.…",
+   "label": "GPT-6 Astra for Law",
+   "model": "gpt-6-astra-law",
+   "text": "For GPT-6 Astra for Law, GPT-6.2 Astra for Law, GPT-6 Rosalind, and the Healthcare model configurations listed here, promotional pricing is available at least through December 31, 2026.",
    "source": "openai_pricing",
    "url": "https://developers.openai.com/api/docs/pricing",
    "replacement": null,
-   "first_seen": "2026-11-10T00:55:21+00:00"
+   "first_seen": "2026-12-21T23:53:09+00:00"
   },
   {
    "vendor": "google",
@@ -104,7 +104,7 @@
    "text": null,
    "source": "anthropic_deprecations",
    "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-   "replacement": "claude-opus-5-5",
+   "replacement": "claude-opus-5-6 or claude-opus-5-5",
    "first_seen": "2026-11-24T03:31:39+00:00"
   },
   {
@@ -178,6 +178,18 @@
    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
    "replacement": "gemini-live-1",
    "first_seen": "2026-11-13T22:58:33+00:00"
+  },
+  {
+   "vendor": "openai",
+   "kind": "price",
+   "date": "2027-03-31",
+   "label": "gpt-6.2-cyber",
+   "model": null,
+   "text": "…$40.00 Short $0.40 Short $10.00 Short $20.00 ChatGPT chat-latest $5.00 $30.00 $0.50 - - All models For GPT-6.3 Astra for Law, promotional pricing is available through March 31, 2027.…",
+   "source": "openai_pricing",
+   "url": "https://developers.openai.com/api/docs/pricing",
+   "replacement": null,
+   "first_seen": "2026-12-21T23:53:09+00:00"
   },
   {
    "vendor": "google",
