@@ -937,3 +937,5 @@
 {"at": "2026-12-23T03:44:34+00:00", "confirmed_at": "2026-12-24T03:44:34+00:00", "model": "gemini-3.5-flash", "event": "price_change", "old": 3.375, "new": 1.5, "change_pct": -55.56, "old_seller": "bizrouter", "new_seller": "bizrouter"}
 {"at": "2026-12-22T22:34:58+00:00", "confirmed_at": "2026-12-23T22:34:58+00:00", "model": "mimo-v2.6-flash", "event": "price_change", "old": 0.10297, "new": 0.092768, "change_pct": -9.91, "old_seller": "atlascloud", "new_seller": "openrouter", "item": "cached"}
 {"at": "2026-12-22T22:34:58+00:00", "confirmed_at": "2026-12-23T22:34:58+00:00", "model": "mimo-v2.6-pro", "event": "price_change", "old": 0.284526, "new": 0.268719, "change_pct": -5.56, "old_seller": "openrouter", "new_seller": "openrouter", "item": "cached"}
+{"at": "2026-12-24T12:51:44+00:00", "model": "glm-5.4", "event": "new_seller", "old": 1.9, "new": 1.8275, "change_pct": -3.82, "old_seller": "openrouter", "new_seller": "deepinfra"}
+{"at": "2026-12-24T12:51:44+00:00", "model": "glm-5.4", "event": "new_seller", "old": 3.3, "new": 3.1025, "change_pct": -5.98, "old_seller": "openrouter", "new_seller": "deepinfra", "item": "output_heavy"}
