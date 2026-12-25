@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-25T03:32:14+00:00",
+ "collected_at": "2026-12-25T12:43:20+00:00",
  "scenario": {
   "name": "3:1 입력 중심, 캐시 없음",
   "input": 3,
@@ -41,7 +41,7 @@
     "output_heavy": 40.0,
     "cached": 14.88125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -55,7 +55,7 @@
     "output_heavy": 40.0,
     "cached": 14.88125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -70,7 +70,7 @@
      "output_heavy": 40.0,
      "cached": 14.88125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "anthropic",
@@ -84,7 +84,7 @@
      "output_heavy": 40.0,
      "cached": 14.88125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -114,7 +114,7 @@
     "output_heavy": 20.0,
     "cached": 7.6375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -128,7 +128,7 @@
     "output_heavy": 20.0,
     "cached": 7.6375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -143,7 +143,7 @@
      "output_heavy": 20.0,
      "cached": 7.6375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -157,7 +157,7 @@
      "output_heavy": 20.0,
      "cached": 10.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -189,7 +189,7 @@
     "output_heavy": 8.0,
     "cached": 3.055,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -203,7 +203,7 @@
     "output_heavy": 8.0,
     "cached": 3.055,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -218,7 +218,7 @@
      "output_heavy": 8.0,
      "cached": 3.055,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "databricks",
@@ -232,7 +232,7 @@
      "output_heavy": 8.0,
      "cached": 3.055,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -263,7 +263,7 @@
     "output_heavy": 4.0,
     "cached": 1.5275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -277,7 +277,7 @@
     "output_heavy": 4.0,
     "cached": 1.5275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -292,7 +292,7 @@
      "output_heavy": 4.0,
      "cached": 1.5275,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -306,7 +306,7 @@
      "output_heavy": 4.0,
      "cached": 2.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -337,7 +337,7 @@
     "output_heavy": 40.0,
     "cached": 15.275,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -353,7 +353,7 @@
      "output_heavy": 40.0,
      "cached": 20.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "databricks",
@@ -367,7 +367,7 @@
      "output_heavy": 40.0,
      "cached": 15.275,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -398,7 +398,7 @@
     "output_heavy": 16.0,
     "cached": 6.11,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -414,7 +414,7 @@
      "output_heavy": 16.0,
      "cached": 6.11,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "azure",
@@ -428,7 +428,7 @@
      "output_heavy": 16.0,
      "cached": 6.11,
      "region": "us",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -459,7 +459,7 @@
     "output_heavy": 9.5,
     "cached": 3.555,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -475,7 +475,7 @@
      "output_heavy": 9.5,
      "cached": 4.5,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "amazon",
@@ -489,7 +489,7 @@
      "output_heavy": 9.5,
      "cached": 3.555,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -520,7 +520,7 @@
     "output_heavy": 0.95,
     "cached": 0.3555,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -536,7 +536,7 @@
      "output_heavy": 0.95,
      "cached": 0.45,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "amazon",
@@ -550,7 +550,7 @@
      "output_heavy": 0.95,
      "cached": 0.3555,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -581,7 +581,7 @@
     "output_heavy": 3.0,
     "cached": 1.145625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -597,7 +597,7 @@
      "output_heavy": 3.0,
      "cached": 1.145625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "databricks",
@@ -611,7 +611,7 @@
      "output_heavy": 3.0,
      "cached": 1.145625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -642,7 +642,7 @@
     "output_heavy": 9.5,
     "cached": 4.5,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -658,7 +658,7 @@
      "output_heavy": 9.5,
      "cached": 3.555,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "vertex",
@@ -672,7 +672,7 @@
      "output_heavy": 9.5,
      "cached": 3.555,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -704,7 +704,7 @@
     "output_heavy": 0.7,
     "cached": 0.30575,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -718,7 +718,7 @@
     "output_heavy": 3.65,
     "cached": 1.5515,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -733,7 +733,7 @@
      "output_heavy": 0.9125,
      "cached": 0.387875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -747,7 +747,7 @@
      "output_heavy": 1.25,
      "cached": 0.50325,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -795,7 +795,7 @@
     "output_heavy": 0.05875,
     "cached": 0.03625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -809,7 +809,7 @@
     "output_heavy": 0.4125,
     "cached": 0.1745,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -824,7 +824,7 @@
      "output_heavy": 0.103125,
      "cached": 0.043625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -838,7 +838,7 @@
      "output_heavy": 0.1975,
      "cached": 0.083625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -888,7 +888,7 @@
     "output_heavy": 6.0,
     "cached": 2.29125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -904,7 +904,7 @@
      "output_heavy": 9.1225,
      "cached": 3.2845,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "greenpt",
@@ -918,7 +918,7 @@
      "output_heavy": 9.240483,
      "cached": 3.542185,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -960,7 +960,7 @@
     "output_heavy": 0.2325,
     "cached": 0.096712,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -976,7 +976,7 @@
      "output_heavy": 0.2375,
      "cached": 0.087825,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "Relace",
@@ -990,7 +990,7 @@
      "output_heavy": 0.1875,
      "cached": 0.09425,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -1037,7 +1037,7 @@
     "output_heavy": 1.65,
     "cached": 0.65505,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -1053,7 +1053,7 @@
      "output_heavy": 1.65,
      "cached": 0.65505,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -1067,7 +1067,7 @@
      "output_heavy": 1.65,
      "cached": 0.65505,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -1110,7 +1110,7 @@
     "output_heavy": 32.0,
     "cached": 12.01,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -1124,7 +1124,7 @@
     "output_heavy": 32.0,
     "cached": 12.01,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -1139,7 +1139,7 @@
      "output_heavy": 32.0,
      "cached": 12.01,
      "region": "Global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "OpenAI",
@@ -1153,7 +1153,7 @@
      "output_heavy": 32.0,
      "cached": 16.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -1185,7 +1185,7 @@
     "output_heavy": 32.0,
     "cached": 12.01,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -1201,7 +1201,7 @@
      "output_heavy": 32.0,
      "cached": 16.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "databricks",
@@ -1215,7 +1215,7 @@
      "output_heavy": 32.0,
      "cached": 12.22,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -1246,7 +1246,7 @@
     "output_heavy": 8.0,
     "cached": 3.0025,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -1260,7 +1260,7 @@
     "output_heavy": 8.0,
     "cached": 3.0025,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -1275,7 +1275,7 @@
      "output_heavy": 8.0,
      "cached": 3.0025,
      "region": "Global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "OpenAI",
@@ -1289,7 +1289,7 @@
      "output_heavy": 8.0,
      "cached": 4.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -1320,7 +1320,7 @@
     "output_heavy": 4.0,
     "cached": 1.50125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -1334,7 +1334,7 @@
     "output_heavy": 4.0,
     "cached": 1.50125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -1349,7 +1349,7 @@
      "output_heavy": 4.0,
      "cached": 2.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "databricks",
@@ -1363,7 +1363,7 @@
      "output_heavy": 4.0,
      "cached": 1.5275,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -1393,7 +1393,7 @@
     "output_heavy": 8.0,
     "cached": 3.0025,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -1409,7 +1409,7 @@
      "output_heavy": 8.0,
      "cached": 4.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "databricks",
@@ -1423,7 +1423,7 @@
      "output_heavy": 8.0,
      "cached": 3.055,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -1454,7 +1454,7 @@
     "output_heavy": 8.0,
     "cached": 3.055,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -1470,7 +1470,7 @@
      "output_heavy": 8.0,
      "cached": 4.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "databricks",
@@ -1484,7 +1484,7 @@
      "output_heavy": 8.0,
      "cached": 3.055,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -1515,7 +1515,7 @@
     "output_heavy": 0.4,
     "cached": 0.15275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -1529,7 +1529,7 @@
     "output_heavy": 0.4,
     "cached": 0.15275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -1544,7 +1544,7 @@
      "output_heavy": 0.4,
      "cached": 0.15275,
      "region": "Global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "OpenAI",
@@ -1558,7 +1558,7 @@
      "output_heavy": 0.4,
      "cached": 0.2,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -1590,7 +1590,7 @@
     "output_heavy": 0.312,
     "cached": 0.296,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -1606,7 +1606,7 @@
      "output_heavy": 0.39,
      "cached": 0.37,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -1620,7 +1620,7 @@
      "output_heavy": 0.39,
      "cached": 0.37,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -1657,7 +1657,7 @@
     "output_heavy": 23.75,
     "cached": 8.8875,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -1673,7 +1673,7 @@
      "output_heavy": 23.75,
      "cached": 11.25,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "azure",
@@ -1687,7 +1687,7 @@
      "output_heavy": 23.75,
      "cached": 8.8875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -1718,7 +1718,7 @@
     "output_heavy": 11.875,
     "cached": 5.625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -1734,7 +1734,7 @@
      "output_heavy": 11.875,
      "cached": 4.44375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "databricks",
@@ -1748,7 +1748,7 @@
      "output_heavy": 11.875,
      "cached": 4.44375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -1777,7 +1777,7 @@
     "output_heavy": 3.5625,
     "cached": 1.33575,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -1793,7 +1793,7 @@
      "output_heavy": 3.5625,
      "cached": 1.333125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "azure",
@@ -1807,7 +1807,7 @@
      "output_heavy": 3.5625,
      "cached": 1.333125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -1836,7 +1836,7 @@
     "output_heavy": 10.9375,
     "cached": 3.98825,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -1852,7 +1852,7 @@
      "output_heavy": 10.9375,
      "cached": 3.985625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "databricks",
@@ -1866,7 +1866,7 @@
      "output_heavy": 10.9375,
      "cached": 3.985625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -1895,7 +1895,7 @@
     "output_heavy": 3.92125,
     "cached": 1.477632,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -1911,7 +1911,7 @@
      "output_heavy": 4.0,
      "cached": 1.5275,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "Fireworks",
@@ -1925,7 +1925,7 @@
      "output_heavy": 5.0,
      "cached": 1.909375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -1970,7 +1970,7 @@
     "output_heavy": 16.0,
     "cached": 6.005,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -1984,7 +1984,7 @@
     "output_heavy": 16.0,
     "cached": 6.005,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -1999,7 +1999,7 @@
      "output_heavy": 16.0,
      "cached": 6.005,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -2013,7 +2013,7 @@
      "output_heavy": 16.0,
      "cached": 8.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -2045,7 +2045,7 @@
     "output_heavy": 40.0,
     "cached": 15.275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -2059,7 +2059,7 @@
     "output_heavy": 40.0,
     "cached": 15.275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -2074,7 +2074,7 @@
      "output_heavy": 40.0,
      "cached": 15.275,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -2088,7 +2088,7 @@
      "output_heavy": 40.0,
      "cached": 20.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -2120,7 +2120,7 @@
     "output_heavy": 20.0,
     "cached": 7.6375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -2134,7 +2134,7 @@
     "output_heavy": 20.0,
     "cached": 7.6375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -2149,7 +2149,7 @@
      "output_heavy": 20.0,
      "cached": 7.6375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -2163,7 +2163,7 @@
      "output_heavy": 20.0,
      "cached": 10.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -2195,7 +2195,7 @@
     "output_heavy": 12.0,
     "cached": 4.5825,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -2209,7 +2209,7 @@
     "output_heavy": 12.0,
     "cached": 4.5825,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -2224,7 +2224,7 @@
      "output_heavy": 12.0,
      "cached": 4.5825,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -2238,7 +2238,7 @@
      "output_heavy": 12.0,
      "cached": 6.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -2270,7 +2270,7 @@
     "output_heavy": 8.0,
     "cached": 3.0025,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -2284,7 +2284,7 @@
     "output_heavy": 8.0,
     "cached": 3.0025,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -2299,7 +2299,7 @@
      "output_heavy": 8.0,
      "cached": 3.0025,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -2313,7 +2313,7 @@
      "output_heavy": 8.0,
      "cached": 4.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -2344,7 +2344,7 @@
     "output_heavy": 0.4,
     "cached": 0.15275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -2358,7 +2358,7 @@
     "output_heavy": 0.4,
     "cached": 0.15275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -2373,7 +2373,7 @@
      "output_heavy": 0.4,
      "cached": 0.2,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "databricks",
@@ -2387,7 +2387,7 @@
      "output_heavy": 0.4,
      "cached": 0.15275,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -2417,7 +2417,7 @@
     "output_heavy": 2.375,
     "cached": 0.88875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -2433,7 +2433,7 @@
      "output_heavy": 2.375,
      "cached": 0.88875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "vertex",
@@ -2447,7 +2447,7 @@
      "output_heavy": 2.375,
      "cached": 0.88875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -2477,7 +2477,7 @@
     "output_heavy": 5.0,
     "cached": 2.2125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -2491,7 +2491,7 @@
     "output_heavy": 5.0,
     "cached": 2.2125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -2506,7 +2506,7 @@
      "output_heavy": 5.0,
      "cached": 3.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "databricks",
@@ -2520,7 +2520,7 @@
      "output_heavy": 5.0,
      "cached": 2.055,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -2550,7 +2550,7 @@
     "output_heavy": 5.0,
     "cached": 2.2125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -2564,7 +2564,7 @@
     "output_heavy": 5.0,
     "cached": 2.2125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -2579,7 +2579,7 @@
      "output_heavy": 5.0,
      "cached": 3.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "databricks",
@@ -2593,7 +2593,7 @@
      "output_heavy": 5.0,
      "cached": 2.055,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -2625,7 +2625,7 @@
     "output_heavy": 5.0,
     "cached": 2.1075,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -2639,7 +2639,7 @@
     "output_heavy": 5.0,
     "cached": 2.1075,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -2654,7 +2654,7 @@
      "output_heavy": 5.0,
      "cached": 3.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "xai",
@@ -2668,7 +2668,7 @@
      "output_heavy": 5.0,
      "cached": 2.1075,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -2699,7 +2699,7 @@
     "output_heavy": 2.1875,
     "cached": 1.01125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -2713,7 +2713,7 @@
     "output_heavy": 2.1875,
     "cached": 1.01125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -2728,7 +2728,7 @@
      "output_heavy": 2.1875,
      "cached": 1.5625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "xai",
@@ -2742,7 +2742,7 @@
      "output_heavy": 2.1875,
      "cached": 1.01125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -2772,7 +2772,7 @@
     "output_heavy": 2.1875,
     "cached": 1.5625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -2788,7 +2788,7 @@
      "output_heavy": 2.1875,
      "cached": 1.01125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -2802,7 +2802,7 @@
      "output_heavy": 2.1875,
      "cached": 1.01125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -2829,7 +2829,7 @@
     "output_heavy": 2.1875,
     "cached": 1.01125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -2845,7 +2845,7 @@
      "output_heavy": 2.1875,
      "cached": 1.01125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -2859,7 +2859,7 @@
      "output_heavy": 2.1875,
      "cached": 1.01125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -2886,7 +2886,7 @@
     "output_heavy": 0.7475,
     "cached": 0.4625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -2902,7 +2902,7 @@
      "output_heavy": 0.7475,
      "cached": 0.4625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "deepinfra",
@@ -2916,7 +2916,7 @@
      "output_heavy": 0.7475,
      "cached": 0.4625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -2953,7 +2953,7 @@
     "output_heavy": 0.1225,
     "cached": 0.0581,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -2969,7 +2969,7 @@
      "output_heavy": 0.1225,
      "cached": 0.0581,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "DeepInfra",
@@ -2983,7 +2983,7 @@
      "output_heavy": 0.126,
      "cached": 0.05976,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -3024,7 +3024,7 @@
     "output_heavy": 0.35,
     "cached": 0.29,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -3040,7 +3040,7 @@
      "output_heavy": 0.35,
      "cached": 0.29,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "deepinfra",
@@ -3054,7 +3054,7 @@
      "output_heavy": 0.35,
      "cached": 0.22175,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -3094,7 +3094,7 @@
     "output_heavy": 1.03,
     "cached": 0.435125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -3108,7 +3108,7 @@
     "output_heavy": 1.03,
     "cached": 0.435125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -3123,7 +3123,7 @@
      "output_heavy": 1.03,
      "cached": 0.435125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "zai",
@@ -3137,7 +3137,7 @@
      "output_heavy": 1.03,
      "cached": 0.435125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -3175,7 +3175,7 @@
     "output_heavy": 4.12575,
     "cached": 2.47525,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -3191,7 +3191,7 @@
      "output_heavy": 4.12575,
      "cached": 2.47525,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "deepinfra",
@@ -3205,7 +3205,7 @@
      "output_heavy": 4.12575,
      "cached": 1.71715,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -3244,7 +3244,7 @@
     "output_heavy": 3.6875,
     "cached": 1.593,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -3260,7 +3260,7 @@
      "output_heavy": 6.25,
      "cached": 3.75,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -3274,7 +3274,7 @@
      "output_heavy": 6.25,
      "cached": 3.75,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -3314,7 +3314,7 @@
     "output_heavy": 0.105,
     "cached": 0.0424,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -3330,7 +3330,7 @@
      "output_heavy": 0.105,
      "cached": 0.0424,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -3344,7 +3344,7 @@
      "output_heavy": 0.105,
      "cached": 0.055,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -3380,7 +3380,7 @@
     "output_heavy": 0.89475,
     "cached": 0.36675,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -3396,7 +3396,7 @@
      "output_heavy": 1.04,
      "cached": 0.4256,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "alibaba",
@@ -3410,7 +3410,7 @@
      "output_heavy": 1.04,
      "cached": 0.4088,
      "region": "global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -3448,7 +3448,7 @@
     "output_heavy": 0.31475,
     "cached": 0.18025,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -3464,7 +3464,7 @@
      "output_heavy": 0.31475,
      "cached": 0.18025,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "deepinfra",
@@ -3478,7 +3478,7 @@
      "output_heavy": 0.31475,
      "cached": 0.128328,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -3518,7 +3518,7 @@
     "output_heavy": 0.7875,
     "cached": 0.3625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -3534,7 +3534,7 @@
      "output_heavy": 1.0225,
      "cached": 0.35595,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "StreamLake",
@@ -3548,7 +3548,7 @@
      "output_heavy": 0.83125,
      "cached": 0.32025,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -3593,7 +3593,7 @@
     "output_heavy": 1.484375,
     "cached": 0.555469,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -3604,12 +3604,12 @@
      "listed_as": "qwen/qwen3.6-plus",
      "input": 0.325,
      "output": 1.95,
-     "cache_read": null,
+     "cache_read": 0.0325,
      "blended": 0.73125,
      "output_heavy": 1.54375,
-     "cached": 0.73125,
+     "cached": 0.577688,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "qwen",
@@ -3623,7 +3623,7 @@
      "output_heavy": 2.375,
      "cached": 1.125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -3662,7 +3662,7 @@
     "output_heavy": 4.12575,
     "cached": 2.47525,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -3678,7 +3678,7 @@
      "output_heavy": 5.0,
      "cached": 2.08125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "Alibaba",
@@ -3692,7 +3692,7 @@
      "output_heavy": 5.0,
      "cached": 2.08125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -3729,7 +3729,7 @@
     "output_heavy": 0.678,
     "cached": 0.274,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -3745,7 +3745,7 @@
      "output_heavy": 0.8475,
      "cached": 0.3425,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -3759,7 +3759,7 @@
      "output_heavy": 0.8475,
      "cached": 0.3425,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -3797,7 +3797,7 @@
     "output_heavy": 0.325,
     "cached": 0.175,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -3813,7 +3813,7 @@
      "output_heavy": 0.325,
      "cached": 0.175,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -3827,7 +3827,7 @@
      "output_heavy": 0.325,
      "cached": 0.175,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -3862,7 +3862,7 @@
     "output_heavy": 0.45,
     "cached": 0.27,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -3878,7 +3878,7 @@
      "output_heavy": 0.5,
      "cached": 0.3,
      "region": "global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -3892,7 +3892,7 @@
      "output_heavy": 0.86,
      "cached": 0.4,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -3928,7 +3928,7 @@
     "output_heavy": 0.3525,
     "cached": 0.15435,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -3944,7 +3944,7 @@
      "output_heavy": 0.59,
      "cached": 0.25,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "flexai",
@@ -3958,7 +3958,7 @@
      "output_heavy": 0.685,
      "cached": 0.250375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -4001,7 +4001,7 @@
     "output_heavy": 0.71,
     "cached": 0.37,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -4017,7 +4017,7 @@
      "output_heavy": 0.71,
      "cached": 0.37,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "deepinfra",
@@ -4031,7 +4031,7 @@
      "output_heavy": 0.71,
      "cached": 0.32275,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -4069,7 +4069,7 @@
     "output_heavy": 1.05,
     "cached": 0.410625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -4085,7 +4085,7 @@
      "output_heavy": 1.88475,
      "cached": 0.68316,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "flexai",
@@ -4099,7 +4099,7 @@
      "output_heavy": 1.88475,
      "cached": 0.68316,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -4140,7 +4140,7 @@
     "output_heavy": 0.628,
     "cached": 0.2462,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -4156,7 +4156,7 @@
      "output_heavy": 0.785,
      "cached": 0.355,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -4170,7 +4170,7 @@
      "output_heavy": 0.785,
      "cached": 0.355,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -4209,7 +4209,7 @@
     "output_heavy": 1.21875,
     "cached": 0.53625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -4225,7 +4225,7 @@
      "output_heavy": 1.46625,
      "cached": 0.550156,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "DeepInfra",
@@ -4239,7 +4239,7 @@
      "output_heavy": 1.612,
      "cached": 0.676,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -4278,7 +4278,7 @@
     "output_heavy": 1.705,
     "cached": 0.61105,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -4294,7 +4294,7 @@
      "output_heavy": 1.705,
      "cached": 0.61105,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "Alibaba",
@@ -4308,7 +4308,7 @@
      "output_heavy": 1.625,
      "cached": 0.715,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -4344,7 +4344,7 @@
     "output_heavy": 1.89,
     "cached": 0.7734,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -4360,7 +4360,7 @@
      "output_heavy": 1.8525,
      "cached": 0.8775,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -4374,7 +4374,7 @@
      "output_heavy": 2.3625,
      "cached": 1.0875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -4414,7 +4414,7 @@
     "output_heavy": 0.63,
     "cached": 0.26375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -4430,7 +4430,7 @@
      "output_heavy": 0.681806,
      "cached": 0.334219,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -4444,7 +4444,7 @@
      "output_heavy": 1.025,
      "cached": 0.675,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -4481,7 +4481,7 @@
     "output_heavy": 0.78,
     "cached": 0.3081,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -4497,7 +4497,7 @@
      "output_heavy": 1.2,
      "cached": 0.474,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -4511,7 +4511,7 @@
      "output_heavy": 1.2,
      "cached": 0.6,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -4547,7 +4547,7 @@
     "output_heavy": 1.490625,
     "cached": 0.871875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -4561,7 +4561,7 @@
     "output_heavy": 3.65,
     "cached": 1.5515,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -4576,7 +4576,7 @@
      "output_heavy": 1.490625,
      "cached": 0.871875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "deepinfra",
@@ -4590,7 +4590,7 @@
      "output_heavy": 1.490625,
      "cached": 0.631687,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -4635,7 +4635,7 @@
     "output_heavy": 2.5185,
     "cached": 1.070535,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -4649,7 +4649,7 @@
     "output_heavy": 3.65,
     "cached": 1.5515,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -4664,7 +4664,7 @@
      "output_heavy": 2.8875,
      "cached": 1.218875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "deepinfra",
@@ -4678,7 +4678,7 @@
      "output_heavy": 2.8875,
      "cached": 1.218875,
      "region": "global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -4720,7 +4720,7 @@
     "output_heavy": 1.59,
     "cached": 0.93,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -4734,7 +4734,7 @@
     "output_heavy": 2.65,
     "cached": 1.13,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -4749,7 +4749,7 @@
      "output_heavy": 1.59,
      "cached": 0.93,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "StreamLake",
@@ -4763,7 +4763,7 @@
      "output_heavy": 1.59,
      "cached": 0.678,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -4806,7 +4806,7 @@
     "output_heavy": 1.625,
     "cached": 0.875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -4820,7 +4820,7 @@
     "output_heavy": 1.8,
     "cached": 0.74275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -4835,7 +4835,7 @@
      "output_heavy": 1.625,
      "cached": 0.875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "deepinfra",
@@ -4849,7 +4849,7 @@
      "output_heavy": 1.625,
      "cached": 0.665,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -4887,7 +4887,7 @@
     "output_heavy": 1.4125,
     "cached": 0.7375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -4901,7 +4901,7 @@
     "output_heavy": 1.8,
     "cached": 0.74275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -4916,7 +4916,7 @@
      "output_heavy": 1.4125,
      "cached": 0.7375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "deepinfra",
@@ -4930,7 +4930,7 @@
      "output_heavy": 1.4125,
      "cached": 0.5695,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -4970,7 +4970,7 @@
     "output_heavy": 0.68,
     "cached": 0.32,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -4984,7 +4984,7 @@
     "output_heavy": 0.875,
     "cached": 0.33575,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -4999,7 +4999,7 @@
      "output_heavy": 0.875,
      "cached": 0.33575,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "zai",
@@ -5013,7 +5013,7 @@
      "output_heavy": 0.875,
      "cached": 0.33575,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -5051,7 +5051,7 @@
     "output_heavy": 1.5,
     "cached": 0.64275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -5065,7 +5065,7 @@
     "output_heavy": 1.5,
     "cached": 0.64275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -5080,7 +5080,7 @@
      "output_heavy": 1.5,
      "cached": 0.64275,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -5094,7 +5094,7 @@
      "output_heavy": 1.5,
      "cached": 0.64275,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -5130,7 +5130,7 @@
     "output_heavy": 7.225,
     "cached": 2.95625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -5144,7 +5144,7 @@
     "output_heavy": 7.225,
     "cached": 2.95625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -5159,7 +5159,7 @@
      "output_heavy": 7.225,
      "cached": 2.95625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -5193,7 +5193,7 @@
     "output_heavy": 3.65,
     "cached": 1.488,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -5207,7 +5207,7 @@
     "output_heavy": 3.65,
     "cached": 1.488,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -5222,7 +5222,7 @@
      "output_heavy": 3.65,
      "cached": 1.488,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -5256,7 +5256,7 @@
     "output_heavy": 0.1,
     "cached": 0.1,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -5270,7 +5270,7 @@
     "output_heavy": 0.1,
     "cached": 0.1,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -5285,7 +5285,7 @@
      "output_heavy": 0.1,
      "cached": 0.1,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -5319,7 +5319,7 @@
     "output_heavy": 0.716,
     "cached": 0.29392,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -5333,7 +5333,7 @@
     "output_heavy": 0.975,
     "cached": 0.399,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -5348,7 +5348,7 @@
      "output_heavy": 0.7775,
      "cached": 0.318,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -5362,7 +5362,7 @@
      "output_heavy": 0.78,
      "cached": 0.42,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -5403,7 +5403,7 @@
     "output_heavy": 0.9,
     "cached": 0.337,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -5419,7 +5419,7 @@
      "output_heavy": 0.975,
      "cached": 0.525,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "tensorx",
@@ -5433,7 +5433,7 @@
      "output_heavy": 0.975,
      "cached": 0.406875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -5461,18 +5461,18 @@
    "group": "china",
    "offers": 24,
    "lowest": {
-    "via": "minimax",
-    "seller": "edenai",
-    "source": "edenai",
-    "listed_as": "minimax-m3.1-flash",
-    "input": 0.075,
-    "output": 0.3,
-    "cache_read": 0.0075,
-    "blended": 0.13125,
-    "output_heavy": 0.24375,
-    "cached": 0.095812,
+    "via": "Venice",
+    "seller": "openrouter",
+    "source": "openrouter",
+    "listed_as": "minimax/minimax-m3.1-flash",
+    "input": 0.0975,
+    "output": 0.39,
+    "cache_read": 0.00975,
+    "blended": 0.170625,
+    "output_heavy": 0.316875,
+    "cached": 0.124556,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -5486,23 +5486,9 @@
     "output_heavy": 0.4875,
     "cached": 0.191625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
-    {
-     "via": "Venice",
-     "seller": "openrouter",
-     "source": "openrouter",
-     "listed_as": "minimax/minimax-m3.1-flash",
-     "input": 0.0975,
-     "output": 0.39,
-     "cache_read": 0.00975,
-     "blended": 0.170625,
-     "output_heavy": 0.316875,
-     "cached": 0.124556,
-     "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
-    },
     {
      "via": "flexai",
      "seller": "edenai",
@@ -5515,7 +5501,21 @@
      "output_heavy": 0.43875,
      "cached": 0.17325,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
+    },
+    {
+     "via": null,
+     "seller": "minimax",
+     "source": "minimax",
+     "listed_as": "MiniMax-M3.1-Flash",
+     "input": 0.15,
+     "output": 0.6,
+     "cache_read": 0.015,
+     "blended": 0.2625,
+     "output_heavy": 0.4875,
+     "cached": 0.191625,
+     "region": null,
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -5532,12 +5532,12 @@
    ],
    "item_lowest": {
     "output_heavy": {
-     "value": 0.24375,
-     "seller": "edenai"
+     "value": 0.316875,
+     "seller": "openrouter"
     },
     "cached": {
-     "value": 0.095812,
-     "seller": "edenai"
+     "value": 0.124556,
+     "seller": "openrouter"
     }
    }
   },
@@ -5557,7 +5557,7 @@
     "output_heavy": 3.0,
     "cached": 1.145625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -5573,7 +5573,7 @@
      "output_heavy": 3.0,
      "cached": 1.145625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "databricks",
@@ -5587,7 +5587,7 @@
      "output_heavy": 3.0,
      "cached": 1.145625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -5619,7 +5619,7 @@
     "output_heavy": 3.0,
     "cached": 1.145625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -5635,7 +5635,7 @@
      "output_heavy": 3.0,
      "cached": 1.5,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -5649,7 +5649,7 @@
      "output_heavy": 3.0,
      "cached": 1.5,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -5682,7 +5682,7 @@
     "output_heavy": 3.0,
     "cached": 1.145625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -5698,7 +5698,7 @@
      "output_heavy": 7.125,
      "cached": 3.375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -5712,7 +5712,7 @@
      "output_heavy": 7.125,
      "cached": 3.375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -5745,7 +5745,7 @@
     "output_heavy": 1.95,
     "cached": 0.70825,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -5761,7 +5761,7 @@
      "output_heavy": 1.95,
      "cached": 0.70825,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "vertex",
@@ -5775,7 +5775,7 @@
      "output_heavy": 1.95,
      "cached": 0.70825,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -5807,7 +5807,7 @@
     "output_heavy": 1.1875,
     "cached": 0.444375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -5823,7 +5823,7 @@
      "output_heavy": 1.1875,
      "cached": 0.5625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -5837,7 +5837,7 @@
      "output_heavy": 1.1875,
      "cached": 0.5625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -5868,7 +5868,7 @@
     "output_heavy": 7.8125,
     "cached": 3.4375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -5884,7 +5884,7 @@
      "output_heavy": 7.8125,
      "cached": 3.4375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "deepinfra",
@@ -5898,7 +5898,7 @@
      "output_heavy": 7.8125,
      "cached": 3.4375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -5927,7 +5927,7 @@
     "output_heavy": 1.95,
     "cached": 0.85,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -5943,7 +5943,7 @@
      "output_heavy": 1.95,
      "cached": 0.85,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "deepinfra",
@@ -5957,7 +5957,7 @@
      "output_heavy": 1.95,
      "cached": 0.85,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -5986,7 +5986,7 @@
     "output_heavy": 0.284375,
     "cached": 0.153125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -6002,7 +6002,7 @@
      "output_heavy": 0.348,
      "cached": 0.164,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "tensorx",
@@ -6016,7 +6016,7 @@
      "output_heavy": 0.366,
      "cached": 0.14165,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -6056,7 +6056,7 @@
     "output_heavy": 1.7375,
     "cached": 0.9125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -6072,7 +6072,7 @@
      "output_heavy": 1.7375,
      "cached": 0.9125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "deepinfra",
@@ -6086,7 +6086,7 @@
      "output_heavy": 1.7375,
      "cached": 0.83375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -6123,7 +6123,7 @@
     "output_heavy": 0.184,
     "cached": 0.104,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -6139,7 +6139,7 @@
      "output_heavy": 0.23,
      "cached": 0.13,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -6153,7 +6153,7 @@
      "output_heavy": 0.23,
      "cached": 0.13,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -6193,7 +6193,7 @@
     "output_heavy": 1.9425,
     "cached": 0.7881,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -6209,7 +6209,7 @@
      "output_heavy": 2.566801,
      "cached": 1.2834,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -6223,7 +6223,7 @@
      "output_heavy": 2.72,
      "cached": 1.0775,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -6266,7 +6266,7 @@
     "output_heavy": 1.625,
     "cached": 0.63875,
     "region": "global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -6280,7 +6280,7 @@
     "output_heavy": 3.3,
     "cached": 1.3101,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -6295,7 +6295,7 @@
      "output_heavy": 1.59,
      "cached": 0.6537,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "tencent",
@@ -6309,7 +6309,7 @@
      "output_heavy": 1.65,
      "cached": 0.65505,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -6355,7 +6355,7 @@
     "output_heavy": 20.0,
     "cached": 7.6375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -6369,7 +6369,7 @@
     "output_heavy": 20.0,
     "cached": 7.6375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -6384,7 +6384,7 @@
      "output_heavy": 20.0,
      "cached": 7.6375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -6398,7 +6398,7 @@
      "output_heavy": 20.0,
      "cached": 10.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -6430,7 +6430,7 @@
     "output_heavy": 20.0,
     "cached": 7.6375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -6444,7 +6444,7 @@
     "output_heavy": 20.0,
     "cached": 7.6375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -6459,7 +6459,7 @@
      "output_heavy": 20.0,
      "cached": 7.6375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "amazon",
@@ -6473,7 +6473,7 @@
      "output_heavy": 20.0,
      "cached": 7.6375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -6504,7 +6504,7 @@
     "output_heavy": 20.0,
     "cached": 7.6375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -6518,7 +6518,7 @@
     "output_heavy": 20.0,
     "cached": 7.6375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -6533,7 +6533,7 @@
      "output_heavy": 20.0,
      "cached": 7.6375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "amazon",
@@ -6547,7 +6547,7 @@
      "output_heavy": 20.0,
      "cached": 7.6375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -6577,7 +6577,7 @@
     "output_heavy": 1.3,
     "cached": 0.7,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -6591,7 +6591,7 @@
     "output_heavy": 1.8,
     "cached": 0.74275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -6606,7 +6606,7 @@
      "output_heavy": 1.8,
      "cached": 0.74275,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "zai",
@@ -6620,7 +6620,7 @@
      "output_heavy": 1.8,
      "cached": 1.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -6657,7 +6657,7 @@
     "output_heavy": 3.3,
     "cached": 1.4275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -6673,7 +6673,7 @@
      "output_heavy": 3.3,
      "cached": 1.396,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -6687,7 +6687,7 @@
      "output_heavy": 3.3,
      "cached": 1.9,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -6722,7 +6722,7 @@
     "output_heavy": 0.315,
     "cached": 0.11875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -6736,7 +6736,7 @@
     "output_heavy": 0.3175,
     "cached": 0.121,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -6751,7 +6751,7 @@
      "output_heavy": 0.3175,
      "cached": 0.121,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -6765,7 +6765,7 @@
      "output_heavy": 0.3175,
      "cached": 0.121,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -6800,7 +6800,7 @@
     "output_heavy": 0.75,
     "cached": 0.31875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -6814,7 +6814,7 @@
     "output_heavy": 0.75,
     "cached": 0.31875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -6829,7 +6829,7 @@
      "output_heavy": 0.75,
      "cached": 0.31875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "Z.AI",
@@ -6843,7 +6843,7 @@
      "output_heavy": 0.75,
      "cached": 0.31875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -6879,7 +6879,7 @@
     "output_heavy": 0.31,
     "cached": 0.1111,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -6893,7 +6893,7 @@
     "output_heavy": 0.31,
     "cached": 0.1111,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -6908,7 +6908,7 @@
      "output_heavy": 0.31,
      "cached": 0.1111,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -6929,7 +6929,7 @@
   "kimi-k2.7-code": {
    "family": "moonshot",
    "group": "china",
-   "offers": 21,
+   "offers": 20,
    "lowest": {
     "via": null,
     "seller": "coreweave",
@@ -6942,7 +6942,7 @@
     "output_heavy": 2.4,
     "cached": 0.948,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -6958,7 +6958,7 @@
      "output_heavy": 2.72,
      "cached": 1.0744,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "inceptron",
@@ -6972,7 +6972,7 @@
      "output_heavy": 2.8125,
      "cached": 1.14875,
      "region": "eu",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -6982,8 +6982,7 @@
     "pleum",
     "requesty",
     "siliconflow",
-    "streamlake",
-    "vercel"
+    "streamlake"
    ],
    "item_lowest": {
     "output_heavy": {
@@ -7012,7 +7011,7 @@
     "output_heavy": 0.775,
     "cached": 0.425,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -7028,7 +7027,7 @@
      "output_heavy": 0.775,
      "cached": 0.425,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "deepinfra",
@@ -7042,7 +7041,7 @@
      "output_heavy": 0.775,
      "cached": 0.362,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -7080,7 +7079,7 @@
     "output_heavy": 0.19,
     "cached": 0.09405,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -7096,7 +7095,7 @@
      "output_heavy": 0.168,
      "cached": 0.12,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -7110,7 +7109,7 @@
      "output_heavy": 0.21,
      "cached": 0.15,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -7148,7 +7147,7 @@
     "output_heavy": 0.825,
     "cached": 0.475,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -7164,7 +7163,7 @@
      "output_heavy": 0.825,
      "cached": 0.475,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "deepinfra",
@@ -7178,7 +7177,7 @@
      "output_heavy": 0.825,
      "cached": 0.37,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -7215,7 +7214,7 @@
     "output_heavy": 0.4725,
     "cached": 0.2575,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -7231,7 +7230,7 @@
      "output_heavy": 0.4875,
      "cached": 0.2625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -7245,7 +7244,7 @@
      "output_heavy": 0.4875,
      "cached": 0.2625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -7282,7 +7281,7 @@
     "output_heavy": 0.05875,
     "cached": 0.03575,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -7298,7 +7297,7 @@
      "output_heavy": 0.0575,
      "cached": 0.045269,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "DeepInfra",
@@ -7312,7 +7311,7 @@
      "output_heavy": 0.11,
      "cached": 0.09,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -7349,7 +7348,7 @@
     "output_heavy": 1.9,
     "cached": 0.9,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -7365,7 +7364,7 @@
      "output_heavy": 1.9,
      "cached": 0.9,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -7379,7 +7378,7 @@
      "output_heavy": 1.9,
      "cached": 0.711,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -7409,12 +7408,12 @@
     "listed_as": "qwen/qwen3.6-flash",
     "input": 0.1875,
     "output": 1.125,
-    "cache_read": null,
+    "cache_read": 0.01875,
     "blended": 0.421875,
     "output_heavy": 0.890625,
-    "cached": 0.421875,
+    "cached": 0.333281,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -7430,7 +7429,7 @@
      "output_heavy": 1.1875,
      "cached": 0.5625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -7444,7 +7443,7 @@
      "output_heavy": 1.1875,
      "cached": 0.5625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -7458,7 +7457,7 @@
      "seller": "openrouter"
     },
     "cached": {
-     "value": 0.421875,
+     "value": 0.333281,
      "seller": "openrouter"
     }
    }
@@ -7479,7 +7478,7 @@
     "output_heavy": 1.25,
     "cached": 0.466,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -7495,7 +7494,7 @@
      "output_heavy": 1.25,
      "cached": 0.466,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -7509,7 +7508,7 @@
      "output_heavy": 1.25,
      "cached": 0.55,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -7543,7 +7542,7 @@
     "output_heavy": 0.12,
     "cached": 0.0531,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -7559,7 +7558,7 @@
      "output_heavy": 0.15,
      "cached": 0.066375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -7573,7 +7572,7 @@
      "output_heavy": 0.15,
      "cached": 0.09,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -7617,7 +7616,7 @@
     "output_heavy": 0.20025,
     "cached": 0.075078,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -7633,7 +7632,7 @@
      "output_heavy": 0.21375,
      "cached": 0.0792,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "Cohere",
@@ -7647,7 +7646,7 @@
      "output_heavy": 0.21375,
      "cached": 0.078938,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -7695,7 +7694,7 @@
     "output_heavy": 0.78,
     "cached": 0.296625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -7729,7 +7728,7 @@
     "output_heavy": 5.0,
     "cached": 2.055,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -7745,7 +7744,7 @@
      "output_heavy": 5.0,
      "cached": 2.08125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "Modal",
@@ -7759,7 +7758,7 @@
      "output_heavy": 5.0,
      "cached": 2.08125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -7798,7 +7797,7 @@
     "output_heavy": 0.4125,
     "cached": 0.1745,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -7832,7 +7831,7 @@
     "output_heavy": 0.175,
     "cached": 0.125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -7848,7 +7847,7 @@
      "output_heavy": 0.425,
      "cached": 0.19625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "tensorx",
@@ -7862,7 +7861,7 @@
      "output_heavy": 0.425,
      "cached": 0.19625,
      "region": "eu",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -7897,7 +7896,7 @@
     "output_heavy": 0.18375,
     "cached": 0.13125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -7911,7 +7910,7 @@
     "output_heavy": 0.245,
     "cached": 0.10297,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -7926,7 +7925,7 @@
      "output_heavy": 0.2125,
      "cached": 0.1375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "Inworld",
@@ -7940,7 +7939,7 @@
      "output_heavy": 0.2205,
      "cached": 0.092768,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -7982,7 +7981,7 @@
     "output_heavy": 0.570937,
     "cached": 0.407813,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -7996,7 +7995,7 @@
     "output_heavy": 0.76125,
     "cached": 0.317265,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -8011,7 +8010,7 @@
      "output_heavy": 0.646,
      "cached": 0.268719,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "deepinfra",
@@ -8025,7 +8024,7 @@
      "output_heavy": 0.684,
      "cached": 0.284526,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -8066,7 +8065,7 @@
     "output_heavy": 6.25,
     "cached": 3.75,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -8082,7 +8081,7 @@
      "output_heavy": 6.25,
      "cached": 3.75,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -8116,7 +8115,7 @@
     "output_heavy": 8.0,
     "cached": 4.0,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -8132,7 +8131,7 @@
      "output_heavy": 16.0,
      "cached": 6.005,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "vertex",
@@ -8146,7 +8145,7 @@
      "output_heavy": 16.0,
      "cached": 6.005,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -8175,7 +8174,7 @@
     "output_heavy": 1.03,
     "cached": 0.435125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -8189,7 +8188,7 @@
     "output_heavy": 1.03,
     "cached": 0.435125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -8204,7 +8203,7 @@
      "output_heavy": 1.03,
      "cached": 0.435125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "Z.AI",
@@ -8218,7 +8217,7 @@
      "output_heavy": 1.03,
      "cached": 0.435125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -8255,7 +8254,7 @@
     "output_heavy": 32.0,
     "cached": 11.905,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -8269,7 +8268,7 @@
     "output_heavy": 32.0,
     "cached": 11.905,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -8284,7 +8283,7 @@
      "output_heavy": 32.0,
      "cached": 11.905,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "anthropic",
@@ -8298,7 +8297,7 @@
      "output_heavy": 32.0,
      "cached": 11.905,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -8328,7 +8327,7 @@
     "output_heavy": 8.0,
     "cached": 4.0,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -8344,7 +8343,7 @@
      "output_heavy": 16.0,
      "cached": 6.005,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "google",
@@ -8358,7 +8357,7 @@
      "output_heavy": 16.0,
      "cached": 6.005,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -8389,7 +8388,7 @@
     "output_heavy": 2.1875,
     "cached": 1.01125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -8405,7 +8404,7 @@
      "output_heavy": 2.1875,
      "cached": 1.01125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -8419,7 +8418,7 @@
      "output_heavy": 2.1875,
      "cached": 1.01125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -8444,7 +8443,7 @@
     "output_heavy": 6.0,
     "cached": 2.251875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -8460,7 +8459,7 @@
      "output_heavy": 6.0,
      "cached": 2.251875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "vertex",
@@ -8474,7 +8473,7 @@
      "output_heavy": 6.0,
      "cached": 2.251875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -8504,7 +8503,7 @@
     "output_heavy": 12.0,
     "cached": 4.50375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -8520,7 +8519,7 @@
      "output_heavy": 12.0,
      "cached": 4.5825,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "databricks",
@@ -8534,7 +8533,7 @@
      "output_heavy": 12.0,
      "cached": 4.5825,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -8565,7 +8564,7 @@
     "output_heavy": 3.53325,
     "cached": 2.11975,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -8581,7 +8580,7 @@
      "output_heavy": 3.53325,
      "cached": 2.11975,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "deepinfra",
@@ -8595,7 +8594,7 @@
      "output_heavy": 3.53325,
      "cached": 1.4152,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -8622,7 +8621,7 @@
   "glm-5.4": {
    "family": "zai",
    "group": "china",
-   "offers": 50,
+   "offers": 48,
    "lowest": {
     "via": null,
     "seller": "gmicloud",
@@ -8635,7 +8634,7 @@
     "output_heavy": 2.555,
     "cached": 1.504999,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -8649,7 +8648,7 @@
     "output_heavy": 3.65,
     "cached": 1.5515,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -8664,7 +8663,7 @@
      "output_heavy": 3.1025,
      "cached": 1.8275,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -8678,7 +8677,7 @@
      "output_heavy": 3.1025,
      "cached": 1.8275,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -8689,7 +8688,6 @@
     "friendli",
     "gmicloud",
     "openrouter",
-    "phala",
     "pleum",
     "requesty",
     "venice",
@@ -8723,7 +8721,7 @@
     "output_heavy": 1.89375,
     "cached": 1.03125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -8737,7 +8735,7 @@
     "output_heavy": 2.525,
     "cached": 0.98125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -8752,7 +8750,7 @@
      "output_heavy": 2.525,
      "cached": 0.98125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "fireworks_ai",
@@ -8766,7 +8764,7 @@
      "output_heavy": 2.525,
      "cached": 0.98125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -8794,7 +8792,7 @@
   "qwen4-35b-a3b": {
    "family": "alibaba_qwen",
    "group": "china",
-   "offers": 27,
+   "offers": 28,
    "lowest": {
     "via": "Venice",
     "seller": "openrouter",
@@ -8807,10 +8805,24 @@
     "output_heavy": 0.1175,
     "cached": 0.0525,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
+    {
+     "via": "Wafer",
+     "seller": "openrouter",
+     "source": "openrouter",
+     "listed_as": "qwen/qwen4-35b-a3b",
+     "input": 0.03,
+     "output": 0.18,
+     "cache_read": 0.003,
+     "blended": 0.0675,
+     "output_heavy": 0.1425,
+     "cached": 0.053325,
+     "region": null,
+     "collected_at": "2026-12-25T12:43:20+00:00"
+    },
     {
      "via": "PrimeIntellect",
      "seller": "openrouter",
@@ -8823,21 +8835,7 @@
      "output_heavy": 0.1425,
      "cached": 0.052538,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
-    },
-    {
-     "via": "Io Net",
-     "seller": "openrouter",
-     "source": "openrouter",
-     "listed_as": "qwen/qwen4-35b-a3b",
-     "input": 0.045,
-     "output": 0.268,
-     "cache_read": 0.0023,
-     "blended": 0.10075,
-     "output_heavy": 0.21225,
-     "cached": 0.078332,
-     "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -8866,20 +8864,20 @@
   "deepseek-v4.1-flash-1214": {
    "family": "deepseek",
    "group": "china",
-   "offers": 100,
+   "offers": 101,
    "lowest": {
-    "via": "Ornn",
+    "via": "Relace",
     "seller": "openrouter",
     "source": "openrouter",
     "listed_as": "deepseek/deepseek-v4.1-flash-1214",
-    "input": 0.01,
-    "output": 0.12,
-    "cache_read": 0.09,
-    "blended": 0.0375,
-    "output_heavy": 0.0925,
-    "cached": 0.0795,
+    "input": 0.02,
+    "output": 0.1,
+    "cache_read": 0.014,
+    "blended": 0.04,
+    "output_heavy": 0.08,
+    "cached": 0.03685,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -8893,22 +8891,22 @@
     "output_heavy": 0.975,
     "cached": 0.37065,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
-     "via": "Relace",
+     "via": "Ornn",
      "seller": "openrouter",
      "source": "openrouter",
      "listed_as": "deepseek/deepseek-v4.1-flash-1214",
-     "input": 0.02,
-     "output": 0.1,
-     "cache_read": 0.014,
-     "blended": 0.04,
-     "output_heavy": 0.08,
-     "cached": 0.03685,
+     "input": 0.013,
+     "output": 0.21,
+     "cache_read": 0.006,
+     "blended": 0.06225,
+     "output_heavy": 0.16075,
+     "cached": 0.058575,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "DekaLLM",
@@ -8922,7 +8920,7 @@
      "output_heavy": 0.234,
      "cached": 0.085725,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -8970,7 +8968,7 @@
     "output_heavy": 0.78,
     "cached": 0.296625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -9004,7 +9002,7 @@
     "output_heavy": 142.5,
     "cached": 67.5,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -9020,7 +9018,7 @@
      "output_heavy": 142.5,
      "cached": 53.325,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "databricks",
@@ -9034,7 +9032,7 @@
      "output_heavy": 142.5,
      "cached": 53.325,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -9061,7 +9059,7 @@
     "output_heavy": 142.5,
     "cached": 67.5,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -9077,7 +9075,7 @@
      "output_heavy": 142.5,
      "cached": 53.325,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "openai",
@@ -9091,7 +9089,7 @@
      "output_heavy": 142.5,
      "cached": 67.5,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -9118,7 +9116,7 @@
     "output_heavy": 0.9875,
     "cached": 0.368,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -9134,7 +9132,7 @@
      "output_heavy": 0.9875,
      "cached": 0.368,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "azure",
@@ -9148,7 +9146,7 @@
      "output_heavy": 0.9875,
      "cached": 0.368,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -9176,7 +9174,7 @@
     "output_heavy": 10.9375,
     "cached": 3.98825,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -9192,7 +9190,7 @@
      "output_heavy": 10.9375,
      "cached": 3.985625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "azure",
@@ -9206,7 +9204,7 @@
      "output_heavy": 10.9375,
      "cached": 3.985625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -9234,7 +9232,7 @@
     "output_heavy": 131.25,
     "cached": 57.75,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -9250,7 +9248,7 @@
      "output_heavy": 131.25,
      "cached": 57.75,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "openai",
@@ -9264,7 +9262,7 @@
      "output_heavy": 131.25,
      "cached": 57.75,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -9290,7 +9288,7 @@
     "output_heavy": 7.8125,
     "cached": 2.8495,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -9306,7 +9304,7 @@
      "output_heavy": 7.8125,
      "cached": 2.846875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "azure",
@@ -9320,7 +9318,7 @@
      "output_heavy": 7.8125,
      "cached": 2.846875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -9347,7 +9345,7 @@
     "output_heavy": 16.0,
     "cached": 6.005,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -9361,7 +9359,7 @@
     "output_heavy": 16.0,
     "cached": 6.005,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -9376,7 +9374,7 @@
      "output_heavy": 16.0,
      "cached": 6.005,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "vertex",
@@ -9390,7 +9388,7 @@
      "output_heavy": 16.0,
      "cached": 6.005,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -9420,7 +9418,7 @@
     "output_heavy": 8.0,
     "cached": 3.0025,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -9434,7 +9432,7 @@
     "output_heavy": 8.0,
     "cached": 3.0025,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -9449,7 +9447,7 @@
      "output_heavy": 8.0,
      "cached": 3.0025,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "vertex",
@@ -9463,7 +9461,7 @@
      "output_heavy": 8.0,
      "cached": 3.0025,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -9493,7 +9491,7 @@
     "output_heavy": 0.8775,
     "cached": 0.323353,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -9527,7 +9525,7 @@
     "output_heavy": 0.1385,
     "cached": 0.051036,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -9561,7 +9559,7 @@
     "output_heavy": 0.875,
     "cached": 0.38875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -9595,7 +9593,7 @@
     "output_heavy": 32.0,
     "cached": 12.01,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -9619,7 +9617,7 @@
     "output_heavy": 8.0,
     "cached": 3.0025,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -9643,7 +9641,7 @@
     "output_heavy": 32.0,
     "cached": 11.905,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -9657,7 +9655,7 @@
     "output_heavy": 32.0,
     "cached": 11.905,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -9672,7 +9670,7 @@
      "output_heavy": 32.0,
      "cached": 11.905,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -9696,7 +9694,7 @@
     "output_heavy": 40.0,
     "cached": 15.275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -9710,7 +9708,7 @@
     "output_heavy": 40.0,
     "cached": 15.275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -9725,7 +9723,7 @@
      "output_heavy": 40.0,
      "cached": 15.275,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -9749,7 +9747,7 @@
     "output_heavy": 40.0,
     "cached": 14.88125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -9763,7 +9761,7 @@
     "output_heavy": 40.0,
     "cached": 14.88125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -9778,7 +9776,7 @@
      "output_heavy": 40.0,
      "cached": 14.88125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -9802,7 +9800,7 @@
     "output_heavy": 4.0,
     "cached": 1.50125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -9826,7 +9824,7 @@
     "output_heavy": 16.0,
     "cached": 6.11,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -9860,7 +9858,7 @@
     "output_heavy": 0.8775,
     "cached": 0.323353,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -9894,7 +9892,7 @@
     "output_heavy": 8.0,
     "cached": 3.0025,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -9918,7 +9916,7 @@
     "output_heavy": 4.38,
     "cached": 1.8744,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -9934,7 +9932,7 @@
      "output_heavy": 7.3,
      "cached": 3.124,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -9968,7 +9966,7 @@
     "output_heavy": 10.0,
     "cached": 4.1625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -9984,7 +9982,7 @@
      "output_heavy": 10.0,
      "cached": 4.1625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -10018,7 +10016,7 @@
     "output_heavy": 0.4,
     "cached": 0.15275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -10042,7 +10040,7 @@
     "output_heavy": 8.0,
     "cached": 3.055,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -10066,7 +10064,7 @@
     "output_heavy": 40.0,
     "cached": 15.275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -10090,7 +10088,7 @@
     "output_heavy": 0.395,
     "cached": 0.1493,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -10124,7 +10122,7 @@
     "output_heavy": 0.431175,
     "cached": 0.17105,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -10140,7 +10138,7 @@
      "output_heavy": 0.4875,
      "cached": 0.185325,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -10154,7 +10152,7 @@
      "output_heavy": 0.539,
      "cached": 0.3234,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -10192,7 +10190,7 @@
     "output_heavy": 4.7625,
     "cached": 2.07875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -10226,7 +10224,7 @@
     "output_heavy": 0.9475,
     "cached": 0.330068,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -10260,7 +10258,7 @@
     "output_heavy": 9.575,
     "cached": 3.608908,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -10294,7 +10292,7 @@
     "output_heavy": 0.95,
     "cached": 0.3555,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -10318,7 +10316,7 @@
     "output_heavy": 9.5,
     "cached": 3.555,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -10342,7 +10340,7 @@
     "output_heavy": 23.75,
     "cached": 8.8875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -10361,12 +10359,12 @@
     "listed_as": "qwen/qwen3.5-plus-20260420",
     "input": 0.3,
     "output": 1.8,
-    "cache_read": null,
+    "cache_read": 0.03,
     "blended": 0.675,
     "output_heavy": 1.425,
-    "cached": 0.675,
+    "cached": 0.53325,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -10382,7 +10380,7 @@
      "output_heavy": 1.9,
      "cached": 0.9,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -10395,7 +10393,7 @@
      "seller": "openrouter"
     },
     "cached": {
-     "value": 0.675,
+     "value": 0.53325,
      "seller": "openrouter"
     }
    }
@@ -10416,7 +10414,7 @@
     "output_heavy": 2.3575,
     "cached": 0.891595,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -10450,7 +10448,7 @@
     "output_heavy": 3.3125,
     "cached": 1.38625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -10484,7 +10482,7 @@
     "output_heavy": 3.3,
     "cached": 1.4275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -10500,7 +10498,7 @@
      "output_heavy": 3.3,
      "cached": 1.396,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "Z.AI",
@@ -10514,7 +10512,7 @@
      "output_heavy": 3.3,
      "cached": 1.396,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -10550,7 +10548,7 @@
     "output_heavy": 0.6825,
     "cached": 0.3675,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -10566,7 +10564,7 @@
      "output_heavy": 0.975,
      "cached": 0.399,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "minimax",
@@ -10580,7 +10578,7 @@
      "output_heavy": 0.975,
      "cached": 0.399,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -10615,7 +10613,7 @@
     "output_heavy": 1.1875,
     "cached": 0.444375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -10631,7 +10629,7 @@
      "output_heavy": 1.1875,
      "cached": 0.5625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -10645,7 +10643,7 @@
      "output_heavy": 1.1875,
      "cached": 0.444375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -10670,7 +10668,7 @@
     "output_heavy": 1.46625,
     "cached": 0.550156,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -10704,7 +10702,7 @@
     "output_heavy": 0.21125,
     "cached": 0.11375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -10720,7 +10718,7 @@
      "output_heavy": 0.325,
      "cached": 0.175,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "qwen",
@@ -10734,7 +10732,7 @@
      "output_heavy": 0.325,
      "cached": 0.175,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -10768,7 +10766,7 @@
     "output_heavy": 1.235,
     "cached": 0.585,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -10784,7 +10782,7 @@
      "output_heavy": 1.9,
      "cached": 0.9,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -10818,7 +10816,7 @@
     "output_heavy": 1.8,
     "cached": 0.7005,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -10834,7 +10832,7 @@
      "output_heavy": 1.8,
      "cached": 0.7005,
      "region": "global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -10848,7 +10846,7 @@
      "output_heavy": 2.0,
      "cached": 0.81625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -10887,7 +10885,7 @@
     "output_heavy": 0.315,
     "cached": 0.11875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -10903,7 +10901,7 @@
      "output_heavy": 0.315125,
      "cached": 0.145375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "Cloudflare",
@@ -10917,7 +10915,7 @@
      "output_heavy": 0.315125,
      "cached": 0.145375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -10954,7 +10952,7 @@
     "output_heavy": 10.9375,
     "cached": 3.98825,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -10970,7 +10968,7 @@
      "output_heavy": 10.9375,
      "cached": 3.985625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -10984,7 +10982,7 @@
      "output_heavy": 10.9375,
      "cached": 3.985625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -11011,7 +11009,7 @@
     "output_heavy": 10.9375,
     "cached": 3.985625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -11027,7 +11025,7 @@
      "output_heavy": 12.0325,
      "cached": 4.38925,
      "region": "Data Zone",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -11051,7 +11049,7 @@
     "output_heavy": 7.8125,
     "cached": 2.8495,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -11067,7 +11065,7 @@
      "output_heavy": 7.8125,
      "cached": 2.846875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -11081,7 +11079,7 @@
      "output_heavy": 7.8125,
      "cached": 2.846875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -11107,7 +11105,7 @@
     "output_heavy": 7.8125,
     "cached": 2.8495,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -11123,7 +11121,7 @@
      "output_heavy": 7.8125,
      "cached": 2.846875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -11137,7 +11135,7 @@
      "output_heavy": 7.8125,
      "cached": 2.8495,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -11163,7 +11161,7 @@
     "output_heavy": 1.5625,
     "cached": 0.572,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -11179,7 +11177,7 @@
      "output_heavy": 1.5625,
      "cached": 0.569375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -11193,7 +11191,7 @@
      "output_heavy": 1.5625,
      "cached": 0.572,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -11219,7 +11217,7 @@
     "output_heavy": 0.625,
     "cached": 0.30675,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -11253,7 +11251,7 @@
     "output_heavy": 12.0,
     "cached": 4.5825,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -11267,7 +11265,7 @@
     "output_heavy": 12.0,
     "cached": 4.5825,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -11282,7 +11280,7 @@
      "output_heavy": 12.0,
      "cached": 4.5825,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "databricks",
@@ -11296,7 +11294,7 @@
      "output_heavy": 12.0,
      "cached": 4.5825,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -11323,7 +11321,7 @@
     "output_heavy": 0.375,
     "cached": 0.305,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -11357,7 +11355,7 @@
     "output_heavy": 0.78,
     "cached": 0.3665,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -11373,7 +11371,7 @@
      "output_heavy": 0.8175,
      "cached": 0.4525,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -11407,7 +11405,7 @@
     "output_heavy": 0.8175,
     "cached": 0.4525,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -11441,7 +11439,7 @@
     "output_heavy": 7.8125,
     "cached": 2.8495,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -11457,7 +11455,7 @@
      "output_heavy": 7.8125,
      "cached": 2.846875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -11471,7 +11469,7 @@
      "output_heavy": 7.8125,
      "cached": 2.846875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -11498,7 +11496,7 @@
     "output_heavy": 1.5625,
     "cached": 0.572,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -11514,7 +11512,7 @@
      "output_heavy": 1.5625,
      "cached": 0.569375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -11528,7 +11526,7 @@
      "output_heavy": 1.5625,
      "cached": 0.569375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -11556,7 +11554,7 @@
     "output_heavy": 0.3125,
     "cached": 0.1165,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -11572,7 +11570,7 @@
      "output_heavy": 0.3125,
      "cached": 0.113875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -11586,7 +11584,7 @@
      "output_heavy": 0.3125,
      "cached": 0.113875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -11614,7 +11612,7 @@
     "output_heavy": 60.0,
     "cached": 22.9125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -11628,7 +11626,7 @@
     "output_heavy": 60.0,
     "cached": 22.9125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -11643,7 +11641,7 @@
      "output_heavy": 60.0,
      "cached": 22.9125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "databricks",
@@ -11657,7 +11655,7 @@
      "output_heavy": 60.0,
      "cached": 22.9125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -11682,7 +11680,7 @@
     "output_heavy": 0.2275,
     "cached": 0.091263,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -11698,7 +11696,7 @@
      "output_heavy": 0.2275,
      "cached": 0.091263,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "SiliconFlow",
@@ -11712,7 +11710,7 @@
      "output_heavy": 0.2275,
      "cached": 0.1225,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -11748,7 +11746,7 @@
     "output_heavy": 0.2475,
     "cached": 0.1425,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -11764,7 +11762,7 @@
      "output_heavy": 0.25,
      "cached": 0.15,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "nebius",
@@ -11778,7 +11776,7 @@
      "output_heavy": 0.25,
      "cached": 0.15,
      "region": "eu",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -11813,7 +11811,7 @@
     "output_heavy": 0.325,
     "cached": 0.12775,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -11829,7 +11827,7 @@
      "output_heavy": 0.325,
      "cached": 0.12775,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "vertex",
@@ -11843,7 +11841,7 @@
      "output_heavy": 0.325,
      "cached": 0.12775,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -11871,7 +11869,7 @@
     "output_heavy": 7.8125,
     "cached": 2.846875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -11895,7 +11893,7 @@
     "output_heavy": 0.2075,
     "cached": 0.1225,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -11911,7 +11909,7 @@
      "output_heavy": 0.2375,
      "cached": 0.117562,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "DeepInfra",
@@ -11925,7 +11923,7 @@
      "output_heavy": 0.324,
      "cached": 0.172,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -11962,7 +11960,7 @@
     "output_heavy": 6.5,
     "cached": 2.7125,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -11978,7 +11976,7 @@
      "output_heavy": 6.5,
      "cached": 2.7125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -11992,7 +11990,7 @@
      "output_heavy": 6.5,
      "cached": 2.7125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -12020,7 +12018,7 @@
     "output_heavy": 1.3,
     "cached": 0.5425,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -12036,7 +12034,7 @@
      "output_heavy": 1.3,
      "cached": 0.5425,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -12050,7 +12048,7 @@
      "output_heavy": 1.3,
      "cached": 0.5425,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -12078,7 +12076,7 @@
     "output_heavy": 0.325,
     "cached": 0.13825,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -12094,7 +12092,7 @@
      "output_heavy": 0.325,
      "cached": 0.135625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -12108,7 +12106,7 @@
      "output_heavy": 0.325,
      "cached": 0.135625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -12136,7 +12134,7 @@
     "output_heavy": 0.8125,
     "cached": 0.4375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -12170,7 +12168,7 @@
     "output_heavy": 0.95,
     "cached": 0.64,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -12186,7 +12184,7 @@
      "output_heavy": 1.01,
      "cached": 1.01,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -12220,7 +12218,7 @@
     "output_heavy": 8.125,
     "cached": 3.71875,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -12236,7 +12234,7 @@
      "output_heavy": 8.125,
      "cached": 3.71875,
      "region": "Global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "azure",
@@ -12250,7 +12248,7 @@
      "output_heavy": 8.125,
      "cached": 3.71875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -12278,7 +12276,7 @@
     "output_heavy": 0.1375,
     "cached": 0.0925,
     "region": "global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -12294,7 +12292,7 @@
      "output_heavy": 0.915,
      "cached": 0.745,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "Cloudflare",
@@ -12308,7 +12306,7 @@
      "output_heavy": 0.915,
      "cached": 0.745,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -12343,7 +12341,7 @@
     "output_heavy": 0.4875,
     "cached": 0.223125,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -12359,7 +12357,7 @@
      "output_heavy": 0.4875,
      "cached": 0.223125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "openai",
@@ -12373,7 +12371,7 @@
      "output_heavy": 0.4875,
      "cached": 0.223125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -12401,7 +12399,7 @@
     "output_heavy": 0.405,
     "cached": 0.215,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -12435,7 +12433,7 @@
     "output_heavy": 0.71,
     "cached": 0.32275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -12469,7 +12467,7 @@
     "output_heavy": 1.975,
     "cached": 1.125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -12485,7 +12483,7 @@
      "output_heavy": 2.0875,
      "cached": 1.2625,
      "region": "global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "amazon",
@@ -12499,7 +12497,7 @@
      "output_heavy": 4.3875,
      "cached": 2.3625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -12534,7 +12532,7 @@
     "output_heavy": 1.5425,
     "cached": 0.9275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -12568,7 +12566,7 @@
     "output_heavy": 3.9,
     "cached": 1.4826,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -12584,7 +12582,7 @@
      "output_heavy": 4.875,
      "cached": 1.85325,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -12618,7 +12616,7 @@
     "output_heavy": 1.21875,
     "cached": 0.463313,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -12652,7 +12650,7 @@
     "output_heavy": 2.375,
     "cached": 0.88875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -12676,7 +12674,7 @@
     "output_heavy": 0.975,
     "cached": 0.525,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -12692,7 +12690,7 @@
      "output_heavy": 0.975,
      "cached": 0.525,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "minimax",
@@ -12706,7 +12704,7 @@
      "output_heavy": 0.975,
      "cached": 0.38325,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -12741,7 +12739,7 @@
     "output_heavy": 7.8125,
     "cached": 2.8495,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -12757,7 +12755,7 @@
      "output_heavy": 7.8125,
      "cached": 2.846875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -12771,7 +12769,7 @@
      "output_heavy": 7.8125,
      "cached": 2.8495,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -12796,7 +12794,7 @@
     "output_heavy": 3.575,
     "cached": 1.63625,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -12812,7 +12810,7 @@
      "output_heavy": 3.575,
      "cached": 1.63625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -12826,7 +12824,7 @@
      "output_heavy": 3.9325,
      "cached": 1.799875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -12850,7 +12848,7 @@
     "output_heavy": 2.1875,
     "cached": 1.01125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -12866,7 +12864,7 @@
      "output_heavy": 2.1875,
      "cached": 1.01125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -12890,7 +12888,7 @@
     "output_heavy": 8.0,
     "cached": 3.0025,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -12906,7 +12904,7 @@
      "output_heavy": 8.0,
      "cached": 3.0025,
      "region": "global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -12930,7 +12928,7 @@
     "output_heavy": 32.0,
     "cached": 12.01,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -12946,7 +12944,7 @@
      "output_heavy": 32.0,
      "cached": 12.01,
      "region": "global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -12970,7 +12968,7 @@
     "output_heavy": 8.0,
     "cached": 3.0025,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -12986,7 +12984,7 @@
      "output_heavy": 8.0,
      "cached": 3.0025,
      "region": "global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -13010,7 +13008,7 @@
     "output_heavy": 40.0,
     "cached": 15.275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -13026,7 +13024,7 @@
      "output_heavy": 40.0,
      "cached": 15.275,
      "region": "global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -13050,7 +13048,7 @@
     "output_heavy": 5.0,
     "cached": 2.055,
     "region": "global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -13084,7 +13082,7 @@
     "output_heavy": 1.625,
     "cached": 0.63875,
     "region": "global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -13100,7 +13098,7 @@
      "output_heavy": 2.275,
      "cached": 0.995,
      "region": "global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "tensorx",
@@ -13114,7 +13112,7 @@
      "output_heavy": 3.0625,
      "cached": 1.49975,
      "region": "eu",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -13147,7 +13145,7 @@
     "output_heavy": 0.175,
     "cached": 0.083,
     "region": "global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -13163,7 +13161,7 @@
      "output_heavy": 0.245,
      "cached": 0.13825,
      "region": "global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -13196,7 +13194,7 @@
     "output_heavy": 0.76125,
     "cached": 0.317265,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -13212,7 +13210,7 @@
      "output_heavy": 0.76125,
      "cached": 0.317265,
      "region": "sg",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "deepinfra",
@@ -13226,7 +13224,7 @@
      "output_heavy": 2.5,
      "cached": 1.08,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -13260,7 +13258,7 @@
     "output_heavy": 0.245,
     "cached": 0.10297,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -13276,7 +13274,7 @@
      "output_heavy": 1.6,
      "cached": 0.632,
      "region": "global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -13310,7 +13308,7 @@
     "output_heavy": 0.08,
     "cached": 0.04,
     "region": "global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -13344,7 +13342,7 @@
     "output_heavy": 4.8,
     "cached": 1.896,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -13360,7 +13358,7 @@
      "output_heavy": 4.8,
      "cached": 1.896,
      "region": "global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -13394,7 +13392,7 @@
     "output_heavy": 1.7825,
     "cached": 0.73175,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -13410,7 +13408,7 @@
      "output_heavy": 1.7825,
      "cached": 0.73175,
      "region": "global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -13424,7 +13422,7 @@
      "output_heavy": 3.2375,
      "cached": 1.3125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -13459,7 +13457,7 @@
     "output_heavy": 1.3,
     "cached": 0.7,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -13475,7 +13473,7 @@
      "output_heavy": 1.3,
      "cached": 0.7,
      "region": "global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "amazon",
@@ -13489,7 +13487,7 @@
      "output_heavy": 1.4625,
      "cached": 0.7875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -13523,7 +13521,7 @@
     "output_heavy": 12.0,
     "cached": 6.0,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -13539,7 +13537,7 @@
      "output_heavy": 12.0,
      "cached": 6.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "xai",
@@ -13553,7 +13551,7 @@
      "output_heavy": 12.0,
      "cached": 4.81875,
      "region": "global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -13577,7 +13575,7 @@
     "output_heavy": 12.0,
     "cached": 4.81875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -13593,7 +13591,7 @@
      "output_heavy": 20.0,
      "cached": 10.0,
      "region": "global",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -13617,7 +13615,7 @@
     "output_heavy": 0.45,
     "cached": 0.35,
     "region": "global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -13641,7 +13639,7 @@
     "output_heavy": 0.7,
     "cached": 0.7,
     "region": "global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -13675,7 +13673,7 @@
     "output_heavy": 0.575,
     "cached": 0.345,
     "region": "global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -13691,7 +13689,7 @@
      "output_heavy": 0.625,
      "cached": 0.375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "deepinfra",
@@ -13705,7 +13703,7 @@
      "output_heavy": 0.775,
      "cached": 0.725,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -13740,7 +13738,7 @@
     "output_heavy": 2.525,
     "cached": 0.98125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -13774,7 +13772,7 @@
     "output_heavy": 32.0,
     "cached": 12.01,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -13798,7 +13796,7 @@
     "output_heavy": 0.4,
     "cached": 0.15275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -13822,7 +13820,7 @@
     "output_heavy": 4.0,
     "cached": 1.50125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -13846,7 +13844,7 @@
     "output_heavy": 16.0,
     "cached": 6.005,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -13880,7 +13878,7 @@
     "output_heavy": 17.6,
     "cached": 6.6055,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -13896,7 +13894,7 @@
      "output_heavy": 17.6,
      "cached": 6.6055,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -13929,7 +13927,7 @@
     "output_heavy": 1.15,
     "cached": 0.4185,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -13963,7 +13961,7 @@
     "output_heavy": 0.2075,
     "cached": 0.1015,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -13997,7 +13995,7 @@
     "output_heavy": 3.25,
     "cached": 1.35625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -14031,7 +14029,7 @@
     "output_heavy": 0.3125,
     "cached": 0.1375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -14065,7 +14063,7 @@
     "output_heavy": 0.105,
     "cached": 0.0424,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -14099,7 +14097,7 @@
     "output_heavy": 93.75,
     "cached": 41.25,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -14115,7 +14113,7 @@
      "output_heavy": 93.75,
      "cached": 41.25,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -14139,7 +14137,7 @@
     "output_heavy": 9.5,
     "cached": 4.5,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -14155,7 +14153,7 @@
      "output_heavy": 9.5,
      "cached": 4.5,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "deepinfra",
@@ -14169,7 +14167,7 @@
      "output_heavy": 9.5,
      "cached": 4.5,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -14193,7 +14191,7 @@
     "output_heavy": 1.37,
     "cached": 0.54725,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -14227,7 +14225,7 @@
     "output_heavy": 4.8,
     "cached": 1.896,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -14261,7 +14259,7 @@
     "output_heavy": 0.1,
     "cached": 0.1,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -14295,7 +14293,7 @@
     "output_heavy": 1.3,
     "cached": 0.532,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -14329,7 +14327,7 @@
     "output_heavy": 0.27,
     "cached": 0.27,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -14345,7 +14343,7 @@
      "output_heavy": 0.8,
      "cached": 0.6,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -14379,7 +14377,7 @@
     "output_heavy": 1.625,
     "cached": 0.875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -14413,7 +14411,7 @@
     "output_heavy": 0.085,
     "cached": 0.055,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -14429,7 +14427,7 @@
      "output_heavy": 0.175,
      "cached": 0.125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -14463,7 +14461,7 @@
     "output_heavy": 6.25,
     "cached": 3.75,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -14497,7 +14495,7 @@
     "output_heavy": 6.25,
     "cached": 3.75,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -14531,7 +14529,7 @@
     "output_heavy": 6.25,
     "cached": 2.7,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -14565,7 +14563,7 @@
     "output_heavy": 1.1875,
     "cached": 0.5625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -14599,7 +14597,7 @@
     "output_heavy": 2.375,
     "cached": 1.125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -14615,7 +14613,7 @@
      "output_heavy": 2.375,
      "cached": 1.125,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -14649,7 +14647,7 @@
     "output_heavy": 60.0,
     "cached": 22.9125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -14663,7 +14661,7 @@
     "output_heavy": 60.0,
     "cached": 22.9125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -14678,7 +14676,7 @@
      "output_heavy": 66.0,
      "cached": 33.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -14702,7 +14700,7 @@
     "output_heavy": 12.0,
     "cached": 4.5825,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -14716,7 +14714,7 @@
     "output_heavy": 12.0,
     "cached": 4.5825,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -14731,7 +14729,7 @@
      "output_heavy": 13.2,
      "cached": 6.6,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -14755,7 +14753,7 @@
     "output_heavy": 0.735,
     "cached": 0.349875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -14771,7 +14769,7 @@
      "output_heavy": 0.9275,
      "cached": 0.5025,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -14805,7 +14803,7 @@
     "output_heavy": 1.25,
     "cached": 0.75,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -14829,7 +14827,7 @@
     "output_heavy": 1.625,
     "cached": 0.8225,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -14845,7 +14843,7 @@
      "output_heavy": 1.85725,
      "cached": 0.77505,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -14879,7 +14877,7 @@
     "output_heavy": 2.025,
     "cached": 1.075,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -14895,7 +14893,7 @@
      "output_heavy": 2.025,
      "cached": 1.075,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -14909,7 +14907,7 @@
      "output_heavy": 2.08575,
      "cached": 1.10725,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -14943,7 +14941,7 @@
     "output_heavy": 0.975,
     "cached": 0.525,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -14959,7 +14957,7 @@
      "output_heavy": 0.975,
      "cached": 0.525,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": "minimax",
@@ -14973,7 +14971,7 @@
      "output_heavy": 0.975,
      "cached": 0.525,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -15007,7 +15005,7 @@
     "output_heavy": 0.5,
     "cached": 0.3,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -15041,7 +15039,7 @@
     "output_heavy": 1.2,
     "cached": 0.6,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -15075,7 +15073,7 @@
     "output_heavy": 1.75,
     "cached": 0.85,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -15109,7 +15107,7 @@
     "output_heavy": 1.0,
     "cached": 0.6,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -15143,7 +15141,7 @@
     "output_heavy": 1.0,
     "cached": 0.6,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -15177,7 +15175,7 @@
     "output_heavy": 1.0,
     "cached": 0.6,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -15193,7 +15191,7 @@
      "output_heavy": 1.0,
      "cached": 0.6,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -15226,7 +15224,7 @@
     "output_heavy": 3.75,
     "cached": 3.25,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -15250,7 +15248,7 @@
     "output_heavy": 52.5,
     "cached": 37.5,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -15274,7 +15272,7 @@
     "output_heavy": 4.0,
     "cached": 1.50125,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -15290,7 +15288,7 @@
      "output_heavy": 4.4,
      "cached": 1.654,
      "region": "Data Zone",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -15313,7 +15311,7 @@
     "output_heavy": 10.9375,
     "cached": 3.98825,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -15337,7 +15335,7 @@
     "output_heavy": 7.8125,
     "cached": 2.8495,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -15361,7 +15359,7 @@
     "output_heavy": 7.8125,
     "cached": 2.8495,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -15385,7 +15383,7 @@
     "output_heavy": 6.5,
     "cached": 2.7125,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -15401,7 +15399,7 @@
      "output_heavy": 7.15,
      "cached": 2.98375,
      "region": "Data Zone",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -15415,7 +15413,7 @@
      "output_heavy": 7.15,
      "cached": 2.98375,
      "region": "Regional",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -15438,7 +15436,7 @@
     "output_heavy": 3.575,
     "cached": 1.63625,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -15454,7 +15452,7 @@
      "output_heavy": 3.9325,
      "cached": 1.799875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -15468,7 +15466,7 @@
      "output_heavy": 3.9325,
      "cached": 1.799875,
      "region": "Regional",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -15491,7 +15489,7 @@
     "output_heavy": 3.575,
     "cached": 1.4945,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -15507,7 +15505,7 @@
      "output_heavy": 3.575,
      "cached": 1.925,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -15521,7 +15519,7 @@
      "output_heavy": 3.575,
      "cached": 1.491875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -15544,7 +15542,7 @@
     "output_heavy": 48.75,
     "cached": 22.3125,
     "region": "Global",
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -15560,7 +15558,7 @@
      "output_heavy": 53.625,
      "cached": 24.54375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     },
     {
      "via": null,
@@ -15574,7 +15572,7 @@
      "output_heavy": 53.625,
      "cached": 24.54375,
      "region": "Regional",
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -15597,7 +15595,7 @@
     "output_heavy": 53.625,
     "cached": 24.54375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -15621,7 +15619,7 @@
     "output_heavy": 0.4875,
     "cached": 0.2625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -15645,7 +15643,7 @@
     "output_heavy": 0.24375,
     "cached": 0.13125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -15669,7 +15667,7 @@
     "output_heavy": 4.0,
     "cached": 1.5275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -15685,7 +15683,7 @@
      "output_heavy": 8.0,
      "cached": 3.055,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -15708,7 +15706,7 @@
     "output_heavy": 9.75,
     "cached": 4.06875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -15722,7 +15720,7 @@
     "output_heavy": 9.75,
     "cached": 4.06875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [],
    "sellers": [
@@ -15745,7 +15743,7 @@
     "output_heavy": 2.6,
     "cached": 1.085,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -15759,7 +15757,7 @@
     "output_heavy": 2.6,
     "cached": 1.085,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [],
    "sellers": [
@@ -15782,7 +15780,7 @@
     "output_heavy": 3.0,
     "cached": 1.145625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -15796,7 +15794,7 @@
     "output_heavy": 3.0,
     "cached": 1.145625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -15811,7 +15809,7 @@
      "output_heavy": 3.0,
      "cached": 1.145625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -15834,7 +15832,7 @@
     "output_heavy": 3.0,
     "cached": 1.145625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -15848,7 +15846,7 @@
     "output_heavy": 3.0,
     "cached": 1.145625,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -15863,7 +15861,7 @@
      "output_heavy": 3.0,
      "cached": 1.145625,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -15886,7 +15884,7 @@
     "output_heavy": 1.95,
     "cached": 0.70825,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -15900,7 +15898,7 @@
     "output_heavy": 1.95,
     "cached": 0.70825,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -15915,7 +15913,7 @@
      "output_heavy": 1.95,
      "cached": 0.70825,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -15938,7 +15936,7 @@
     "output_heavy": 1.1875,
     "cached": 0.444375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -15952,7 +15950,7 @@
     "output_heavy": 1.1875,
     "cached": 0.444375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -15967,7 +15965,7 @@
      "output_heavy": 1.1875,
      "cached": 0.444375,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -15990,7 +15988,7 @@
     "output_heavy": 9.5,
     "cached": 3.555,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -16004,7 +16002,7 @@
     "output_heavy": 9.5,
     "cached": 3.555,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -16019,7 +16017,7 @@
      "output_heavy": 9.5,
      "cached": 3.555,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -16042,7 +16040,7 @@
     "output_heavy": 2.375,
     "cached": 0.88875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -16056,7 +16054,7 @@
     "output_heavy": 2.375,
     "cached": 0.88875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -16071,7 +16069,7 @@
      "output_heavy": 2.375,
      "cached": 0.88875,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -16094,7 +16092,7 @@
     "output_heavy": 0.325,
     "cached": 0.12775,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -16108,7 +16106,7 @@
     "output_heavy": 0.325,
     "cached": 0.12775,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [
     {
@@ -16123,7 +16121,7 @@
      "output_heavy": 0.325,
      "cached": 0.12775,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -16146,7 +16144,7 @@
     "output_heavy": 3.7875,
     "cached": 1.471875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": {
     "via": null,
@@ -16160,7 +16158,7 @@
     "output_heavy": 3.7875,
     "cached": 1.471875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "next_best": [],
    "sellers": [
@@ -16193,7 +16191,7 @@
     "output_heavy": 8.0,
     "cached": 4.0,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [
@@ -16209,7 +16207,7 @@
      "output_heavy": 8.0,
      "cached": 4.0,
      "region": null,
-     "collected_at": "2026-12-25T03:32:14+00:00"
+     "collected_at": "2026-12-25T12:43:20+00:00"
     }
    ],
    "sellers": [
@@ -16242,7 +16240,7 @@
     "output_heavy": 1.1375,
     "cached": 0.4655,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16276,7 +16274,7 @@
     "output_heavy": 3.2375,
     "cached": 1.3125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16310,7 +16308,7 @@
     "output_heavy": 0.3485,
     "cached": 0.142875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16344,7 +16342,7 @@
     "output_heavy": 0.83,
     "cached": 0.3144,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16378,7 +16376,7 @@
     "output_heavy": 1.1375,
     "cached": 0.458675,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16412,7 +16410,7 @@
     "output_heavy": 3.6,
     "cached": 1.422,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16446,7 +16444,7 @@
     "output_heavy": 1.85,
     "cached": 0.666,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16480,7 +16478,7 @@
     "output_heavy": 3.1,
     "cached": 1.3,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16514,7 +16512,7 @@
     "output_heavy": 1.2,
     "cached": 0.474,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16548,7 +16546,7 @@
     "output_heavy": 2.5,
     "cached": 0.932,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16582,7 +16580,7 @@
     "output_heavy": 1.875,
     "cached": 0.699,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16616,7 +16614,7 @@
     "output_heavy": 1.5625,
     "cached": 0.5825,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16650,7 +16648,7 @@
     "output_heavy": 1.42825,
     "cached": 0.6772,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16684,7 +16682,7 @@
     "output_heavy": 0.39325,
     "cached": 0.186615,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16718,7 +16716,7 @@
     "output_heavy": 0.39325,
     "cached": 0.186615,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16752,7 +16750,7 @@
     "output_heavy": 0.39325,
     "cached": 0.186615,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16786,7 +16784,7 @@
     "output_heavy": 1.42825,
     "cached": 0.6772,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16820,7 +16818,7 @@
     "output_heavy": 1.8,
     "cached": 0.74275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16854,7 +16852,7 @@
     "output_heavy": 1.8,
     "cached": 0.74275,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16888,7 +16886,7 @@
     "output_heavy": 2.4,
     "cached": 0.9375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16922,7 +16920,7 @@
     "output_heavy": 0.76125,
     "cached": 0.317265,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16956,7 +16954,7 @@
     "output_heavy": 0.245,
     "cached": 0.10297,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -16990,7 +16988,7 @@
     "output_heavy": 1.76,
     "cached": 0.92,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -17024,7 +17022,7 @@
     "output_heavy": 0.3275,
     "cached": 0.2025,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -17058,7 +17056,7 @@
     "output_heavy": 0.2,
     "cached": 0.2,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -17092,7 +17090,7 @@
     "output_heavy": 0.175,
     "cached": 0.125,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -17126,7 +17124,7 @@
     "output_heavy": 1.1625,
     "cached": 0.4875,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -17160,7 +17158,7 @@
     "output_heavy": 1.5125,
     "cached": 0.7375,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -17194,7 +17192,7 @@
     "output_heavy": 0.24375,
     "cached": 0.093844,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
@@ -17228,7 +17226,7 @@
     "output_heavy": 0.975,
     "cached": 0.399,
     "region": null,
-    "collected_at": "2026-12-25T03:32:14+00:00"
+    "collected_at": "2026-12-25T12:43:20+00:00"
    },
    "direct": null,
    "next_best": [],
