@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-28T03:33:13+00:00",
+ "collected_at": "2026-12-28T14:56:40+00:00",
  "sources": [
   {
    "id": "anthropic_deprecations",
@@ -33,7 +33,7 @@
    "id": "google_changelog",
    "url": "https://ai.google.dev/gemini-api/docs/changelog",
    "ok": true,
-   "count": 2,
+   "count": 4,
    "error": null
   },
   {
@@ -94,6 +94,30 @@
    "url": "https://ai.google.dev/gemini-api/docs/changelog",
    "replacement": null,
    "first_seen": "2026-12-12T12:36:32+00:00"
+  },
+  {
+   "vendor": "google",
+   "kind": "retire",
+   "date": "2027-01-15",
+   "label": "Agent.base_environment is now deprecated",
+   "model": null,
+   "text": "Agent.base_environment is now deprecated and scheduled for removal on January 15, 2027.",
+   "source": "google_changelog",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "replacement": null,
+   "first_seen": "2026-12-28T14:56:40+00:00"
+  },
+  {
+   "vendor": "google",
+   "kind": "retire",
+   "date": "2027-01-15",
+   "label": "…22, 2026 link Agent templates, stateful",
+   "model": null,
+   "text": "…22, 2026 link Agent templates, stateful managed agents, and base_environment deprecation (effective January 15, 2027): Released versioned Agent templates (/v1beta/agents/templa…",
+   "source": "google_changelog",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "replacement": null,
+   "first_seen": "2026-12-28T14:56:40+00:00"
   },
   {
    "vendor": "anthropic",
