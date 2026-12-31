@@ -1,7 +1,7 @@
 {
- "collected_at": "2026-12-30T23:48:51+00:00",
+ "collected_at": "2026-12-31T03:58:16+00:00",
  "site_count": 50,
- "success_count": 44,
+ "success_count": 45,
  "model_count": 15889,
  "sites": [
   {
@@ -12,7 +12,7 @@
    "ok": true,
    "model_count": 300,
    "error": null,
-   "seconds": 2.4
+   "seconds": 1.2
   },
   {
    "id": "gabia_aihub",
@@ -22,7 +22,7 @@
    "ok": false,
    "model_count": 0,
    "error": "가격 표를 찾지 못함 (raw 파일의 page_text/unparsed_tables 확인 -> 전용 파서 필요)",
-   "seconds": 3.0,
+   "seconds": 2.9,
    "carried_over": 154
   },
   {
@@ -33,7 +33,7 @@
    "ok": true,
    "model_count": 154,
    "error": null,
-   "seconds": 1.1
+   "seconds": 1.6
   },
   {
    "id": "openrouter",
@@ -41,9 +41,9 @@
    "url": "https://openrouter.ai/models",
    "method": "api:openrouter",
    "ok": true,
-   "model_count": 1076,
+   "model_count": 1075,
    "error": null,
-   "seconds": 1.0
+   "seconds": 0.4
   },
   {
    "id": "vercel",
@@ -51,9 +51,9 @@
    "url": "https://vercel.com/ai-gateway/models",
    "method": "api:vercel",
    "ok": true,
-   "model_count": 574,
+   "model_count": 572,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "id": "litellm",
@@ -61,9 +61,9 @@
    "url": "https://models.litellm.ai/",
    "method": "api:litellm",
    "ok": true,
-   "model_count": 7949,
+   "model_count": 7953,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "id": "cloudflare",
@@ -73,7 +73,7 @@
    "ok": true,
    "model_count": 59,
    "error": null,
-   "seconds": 4.5
+   "seconds": 4.2
   },
   {
    "id": "requesty",
@@ -83,7 +83,7 @@
    "ok": true,
    "model_count": 843,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.7
   },
   {
    "id": "edenai",
@@ -93,7 +93,7 @@
    "ok": true,
    "model_count": 1320,
    "error": null,
-   "seconds": 1.6
+   "seconds": 2.0
   },
   {
    "id": "fal",
@@ -103,7 +103,7 @@
    "ok": true,
    "model_count": 870,
    "error": null,
-   "seconds": 12.4
+   "seconds": 11.6
   },
   {
    "id": "replicate",
@@ -113,7 +113,7 @@
    "ok": true,
    "model_count": 18,
    "error": null,
-   "seconds": 3.5
+   "seconds": 3.7
   },
   {
    "id": "azure",
@@ -123,7 +123,7 @@
    "ok": true,
    "model_count": 207,
    "error": null,
-   "seconds": 14.1
+   "seconds": 14.3
   },
   {
    "id": "bedrock",
@@ -133,7 +133,7 @@
    "ok": true,
    "model_count": 200,
    "error": null,
-   "seconds": 6.6
+   "seconds": 7.1
   },
   {
    "id": "google_cloud",
@@ -143,7 +143,7 @@
    "ok": true,
    "model_count": 164,
    "error": null,
-   "seconds": 7.8
+   "seconds": 8.1
   },
   {
    "id": "openai",
@@ -153,7 +153,7 @@
    "ok": true,
    "model_count": 41,
    "error": null,
-   "seconds": 3.9
+   "seconds": 3.7
   },
   {
    "id": "anthropic",
@@ -163,7 +163,7 @@
    "ok": true,
    "model_count": 29,
    "error": null,
-   "seconds": 3.9
+   "seconds": 4.2
   },
   {
    "id": "google",
@@ -173,7 +173,7 @@
    "ok": true,
    "model_count": 88,
    "error": null,
-   "seconds": 5.9
+   "seconds": 6.6
   },
   {
    "id": "deepseek",
@@ -183,7 +183,7 @@
    "ok": true,
    "model_count": 4,
    "error": null,
-   "seconds": 3.8
+   "seconds": 4.0
   },
   {
    "id": "xai",
@@ -193,7 +193,7 @@
    "ok": true,
    "model_count": 8,
    "error": null,
-   "seconds": 4.4
+   "seconds": 5.3
   },
   {
    "id": "zai",
@@ -203,7 +203,7 @@
    "ok": true,
    "model_count": 23,
    "error": null,
-   "seconds": 3.6
+   "seconds": 3.5
   },
   {
    "id": "xiaomi_mimo",
@@ -213,7 +213,7 @@
    "ok": true,
    "model_count": 5,
    "error": null,
-   "seconds": 5.5
+   "seconds": 4.8
   },
   {
    "id": "alibaba_qwen",
@@ -223,7 +223,7 @@
    "ok": false,
    "model_count": 0,
    "error": "가격 표를 찾지 못함 (raw 파일의 page_text/unparsed_tables 확인 -> 전용 파서 필요)",
-   "seconds": 9.3,
+   "seconds": 10.6,
    "carried_over": 99
   },
   {
@@ -234,7 +234,7 @@
    "ok": true,
    "model_count": 1,
    "error": null,
-   "seconds": 6.4
+   "seconds": 7.9
   },
   {
    "id": "bfl_flux",
@@ -244,7 +244,7 @@
    "ok": false,
    "model_count": 0,
    "error": "가격 표를 찾지 못함 (raw 파일의 page_text/unparsed_tables 확인 -> 전용 파서 필요)",
-   "seconds": 3.9,
+   "seconds": 3.8,
    "carried_over": 2
   },
   {
@@ -255,7 +255,7 @@
    "ok": true,
    "model_count": 11,
    "error": null,
-   "seconds": 18.0
+   "seconds": 17.7
   },
   {
    "id": "seedance",
@@ -265,7 +265,7 @@
    "ok": true,
    "model_count": 128,
    "error": null,
-   "seconds": 15.6
+   "seconds": 20.5
   },
   {
    "id": "elevenlabs",
@@ -275,7 +275,7 @@
    "ok": true,
    "model_count": 18,
    "error": null,
-   "seconds": 6.1
+   "seconds": 7.0
   },
   {
    "id": "ideogram",
@@ -285,7 +285,7 @@
    "ok": true,
    "model_count": 343,
    "error": null,
-   "seconds": 3.5
+   "seconds": 3.7
   },
   {
    "id": "relace",
@@ -295,7 +295,7 @@
    "ok": false,
    "model_count": 0,
    "error": "가격 표를 찾지 못함 (raw 파일의 page_text/unparsed_tables 확인 -> 전용 파서 필요)",
-   "seconds": 3.0,
+   "seconds": 2.9,
    "carried_over": 3
   },
   {
@@ -306,7 +306,7 @@
    "ok": true,
    "model_count": 92,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.6
   },
   {
    "id": "sailresearch",
@@ -316,7 +316,7 @@
    "ok": true,
    "model_count": 39,
    "error": null,
-   "seconds": 3.8
+   "seconds": 5.1
   },
   {
    "id": "decart",
@@ -326,7 +326,7 @@
    "ok": true,
    "model_count": 2,
    "error": null,
-   "seconds": 4.4
+   "seconds": 3.9
   },
   {
    "id": "deepinfra",
@@ -336,7 +336,7 @@
    "ok": true,
    "model_count": 203,
    "error": null,
-   "seconds": 3.8
+   "seconds": 3.0
   },
   {
    "id": "streamlake",
@@ -346,18 +346,17 @@
    "ok": true,
    "model_count": 51,
    "error": null,
-   "seconds": 18.9
+   "seconds": 7.1
   },
   {
    "id": "atlascloud",
    "name": "atlas cloud",
    "url": "https://www.atlascloud.ai/pricing",
    "method": "browser",
-   "ok": false,
-   "model_count": 0,
-   "error": "가격 표를 찾지 못함 (raw 파일의 page_text/unparsed_tables 확인 -> 전용 파서 필요)",
-   "seconds": 18.5,
-   "carried_over": 20
+   "ok": true,
+   "model_count": 20,
+   "error": null,
+   "seconds": 18.2
   },
   {
    "id": "digitalocean",
@@ -367,7 +366,7 @@
    "ok": true,
    "model_count": 144,
    "error": null,
-   "seconds": 4.3
+   "seconds": 4.7
   },
   {
    "id": "gmicloud",
@@ -377,7 +376,7 @@
    "ok": true,
    "model_count": 91,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.8
   },
   {
    "id": "coreweave",
@@ -387,7 +386,7 @@
    "ok": true,
    "model_count": 25,
    "error": null,
-   "seconds": 5.7
+   "seconds": 5.8
   },
   {
    "id": "nextbit",
@@ -397,7 +396,7 @@
    "ok": true,
    "model_count": 14,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.5
   },
   {
    "id": "phala",
@@ -405,9 +404,9 @@
    "url": "https://phala.com/models",
    "method": "api:phala",
    "ok": true,
-   "model_count": 36,
+   "model_count": 35,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.3
   },
   {
    "id": "novita",
@@ -417,7 +416,7 @@
    "ok": true,
    "model_count": 79,
    "error": null,
-   "seconds": 4.5
+   "seconds": 4.2
   },
   {
    "id": "makora",
@@ -427,7 +426,7 @@
    "ok": true,
    "model_count": 4,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "id": "baidu_qianfan",
@@ -437,7 +436,7 @@
    "ok": true,
    "model_count": 28,
    "error": null,
-   "seconds": 20.6
+   "seconds": 19.9
   },
   {
    "id": "baseten",
@@ -447,7 +446,7 @@
    "ok": false,
    "model_count": 0,
    "error": "가격 표를 찾지 못함 (raw 파일의 page_text/unparsed_tables 확인 -> 전용 파서 필요)",
-   "seconds": 5.3,
+   "seconds": 6.4,
    "carried_over": 19
   },
   {
@@ -458,7 +457,7 @@
    "ok": true,
    "model_count": 102,
    "error": null,
-   "seconds": 18.5
+   "seconds": 19.1
   },
   {
    "id": "siliconflow",
@@ -468,7 +467,7 @@
    "ok": true,
    "model_count": 29,
    "error": null,
-   "seconds": 4.4
+   "seconds": 4.9
   },
   {
    "id": "parasail",
@@ -478,7 +477,7 @@
    "ok": true,
    "model_count": 60,
    "error": null,
-   "seconds": 4.9
+   "seconds": 5.5
   },
   {
    "id": "fireworks",
@@ -488,7 +487,7 @@
    "ok": true,
    "model_count": 9,
    "error": null,
-   "seconds": 5.6
+   "seconds": 4.7
   },
   {
    "id": "venice",
@@ -508,7 +507,7 @@
    "ok": true,
    "model_count": 4,
    "error": null,
-   "seconds": 18.9
+   "seconds": 19.7
   }
  ],
  "changed": true
